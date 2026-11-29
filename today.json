@@ -1,314 +1,219 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-11-28",
-  "puzzleIndex": 88,
+  "date": "2026-11-29",
+  "puzzleIndex": 89,
   "puzzle": {
-    "letters": "paemrstu",
-    "required": "p",
-    "wordCount": 119,
+    "letters": "tahioruy",
+    "required": "t",
+    "wordCount": 55,
     "spangrams": [
-      "temperatures"
+      "authority"
     ],
     "perfectSpangrams": [],
     "hints": {
-      "usurp": {
+      "at": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "take the place of",
-            "example": "gloom had _____ mirth at the party after the news of the terrorist act broke"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "seize and take control without authority and possibly with force",
-            "example": "They will _____ after lunch."
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
           }
         ]
       },
-      "maps": {
+      "to": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "surpass": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "be or do something to a greater degree",
-            "example": "Their performance _____ that of any other student I know."
+            "partOfSpeech": "preposition",
+            "definition": "Toward a place, person, or goal.",
+            "example": "We walked _____ the library."
           },
           {
-            "partOfSpeech": "verb",
-            "definition": "move past",
-            "example": "They will _____ after lunch."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "distinguish oneself",
-            "example": "They will _____ after lunch."
+            "partOfSpeech": "adverb",
+            "definition": "Used before a verb to mean 'in order to'.",
+            "example": "I want _____ play outside."
           }
         ]
       },
-      "pump": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "deliver forth",
-            "example": "_____ bullets into the dummy"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "move up and down",
-            "example": "The athlete _____ weights in the gym"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "question persistently",
-            "example": "The police officer _____ the witnesses for information."
-          }
-        ]
-      },
-      "repress": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "conceal or hide",
-            "example": "They will _____ after lunch."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "block the action of",
-            "example": "They will _____ after lunch."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "put out of one's consciousness",
-            "example": "They will _____ after lunch."
-          }
-        ]
-      },
-      "upset": {
+      "trio": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "the act of upsetting something",
-            "example": "I was badly bruised by the _____ of my sled at a high speed."
+            "definition": "three people considered as a unit",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "an improbable and unexpected victory",
-            "example": "the biggest _____ since David beat Goliath"
+            "definition": "a musical composition for three performers",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "the act of disturbing the mind or body",
-            "example": "Their carelessness could have caused an ecological _____."
+            "definition": "three performers or singers who perform together",
+            "example": "The _____ was easy to notice."
           }
         ]
       },
-      "appear": {
+      "rotary": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "to be issued or published",
-            "example": "Did your latest book _____ yet?"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to come into sight or view",
-            "example": "I suddenly _____ at the wedding."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to come into being or existence",
-            "example": "The cop suddenly _____ on the crime scene."
-          }
-        ]
-      },
-      "supreme": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "highest in excellence or achievement",
-            "example": "_____ among musicians"
+            "partOfSpeech": "noun",
+            "definition": "a road junction at which traffic streams circularly around a central island",
+            "example": "the accident blocked all traffic at the _____"
           },
           {
             "partOfSpeech": "adjective",
-            "definition": "final or last in your life or progress",
-            "example": "the _____ sacrifice"
+            "definition": "relating to or characterized by rotation",
+            "example": "_____ dial"
           },
           {
-            "partOfSpeech": "adjective",
-            "definition": "greatest in status or authority or power",
-            "example": "a _____ tribunal"
+            "partOfSpeech": "noun",
+            "definition": "electrical converter consisting of a synchronous machine that converts alternating to direct current or vice versa",
+            "example": "The _____ was easy to notice."
           }
         ]
       },
-      "pass": {
+      "trout": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a difficult juncture",
-            "example": "a pretty _____"
+            "definition": "flesh of any of several primarily freshwater game and food fishes",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a complimentary ticket",
-            "example": "The conference admission included a _____ for any Disney theme park."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "any authorization to pass or go somewhere",
-            "example": "the _____ to visit had a strict time limit"
+            "definition": "any of various game and food fishes of cool fresh waters mostly smaller than typical salmons",
+            "example": "The _____ was easy to notice."
           }
         ]
       },
-      "trap": {
+      "auto": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "something (often something deceptively attractive) that catches you unawares",
-            "example": "the exam was full of _____ questions"
+            "definition": "a motor vehicle with four wheels",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "ratio": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the relation between things with respect to their comparative quantity, magnitude, or degree",
+            "example": "The _____ of the height and width of a square is 1."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the relative magnitudes of two quantities (usually expressed as a quotient)",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "tray": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "an open receptacle for holding, displaying, or serving articles or food",
+            "example": "I placed the food on the _____ and offered it to my guests."
+          }
+        ]
+      },
+      "hurt": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "feel physical pain",
+            "example": "Were you _____ after the accident?"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "catch in or as if in a trap",
-            "example": "The men _____ foxes"
+            "definition": "to hurt the feelings of",
+            "example": "They _____ me when they did not include me among their guests."
           },
           {
             "partOfSpeech": "verb",
-            "definition": "hold or catch as if in a trap",
-            "example": "The gaps between the teeth _____ food particles"
+            "definition": "to give trouble or pain to",
+            "example": "This exercise will _____ your back."
+          }
+        ]
+      },
+      "throat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a passage resembling a throat in shape or function",
+            "example": "the _____ of the vase"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the passage to the stomach and lungs",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an opening in the vamp of a shoe at the instep",
+            "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "amp",
-      "apart",
-      "ape",
-      "apparatus",
-      "appear",
-      "appears",
-      "appease",
-      "apr",
-      "apt",
-      "asp",
-      "attempt",
-      "attempts",
-      "epa",
-      "erp",
-      "map",
-      "maps",
-      "meetup",
-      "pa",
-      "pap",
-      "paper",
-      "papers",
-      "papua",
-      "par",
-      "para",
-      "parameter",
-      "parameters",
-      "part",
-      "parts",
-      "pas",
-      "pass",
-      "passes",
-      "past",
-      "pasta",
-      "paste",
-      "pat",
-      "pauper",
-      "pea",
-      "peas",
-      "peer",
-      "peers",
-      "pep",
-      "pepper",
-      "per",
-      "perpetuate",
-      "pert",
-      "peruse",
-      "pest",
-      "pet",
-      "pets",
-      "ppm",
-      "prate",
-      "pre",
-      "preempt",
-      "prep",
-      "prepare",
-      "press",
-      "pressure",
-      "psp",
-      "pst",
-      "pts",
-      "pump",
-      "pumps",
-      "pup",
-      "pure",
-      "purse",
-      "pursue",
-      "pus",
-      "put",
-      "puts",
-      "rap",
-      "rapt",
-      "reaper",
-      "rep",
-      "repartee",
-      "repeat",
-      "repress",
-      "rpm",
-      "rrp",
-      "sap",
-      "seep",
-      "sep",
-      "separate",
-      "sept",
-      "setup",
-      "spa",
-      "spam",
-      "spare",
-      "sparse",
-      "spas",
-      "spate",
-      "spears",
-      "stamp",
-      "stamps",
-      "startup",
-      "step",
-      "steps",
-      "strap",
-      "sup",
-      "super",
-      "suppress",
-      "supreme",
-      "surpass",
-      "tampa",
-      "tap",
-      "tape",
-      "taper",
-      "tapes",
-      "temp",
-      "temperate",
-      "temperature",
-      "temperatures",
-      "trap",
-      "ump",
-      "up",
-      "upper",
-      "ups",
-      "upset",
-      "usps",
-      "usurp"
+      "art",
+      "at",
+      "ata",
+      "ati",
+      "author",
+      "authority",
+      "auto",
+      "hart",
+      "hat",
+      "hit",
+      "hortatory",
+      "hot",
+      "hurt",
+      "hut",
+      "iota",
+      "it",
+      "oat",
+      "orator",
+      "out",
+      "rat",
+      "ratio",
+      "root",
+      "rot",
+      "rotary",
+      "rut",
+      "ruth",
+      "tar",
+      "tat",
+      "tattoo",
+      "taut",
+      "thai",
+      "that",
+      "thirty",
+      "thou",
+      "throat",
+      "thru",
+      "thu",
+      "thy",
+      "to",
+      "too",
+      "tooth",
+      "tot",
+      "tour",
+      "tout",
+      "toy",
+      "toyota",
+      "tray",
+      "tri",
+      "trio",
+      "trout",
+      "troy",
+      "truth",
+      "try",
+      "tyro",
+      "youth"
     ]
   }
 }

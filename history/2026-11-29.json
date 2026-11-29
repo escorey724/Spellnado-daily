@@ -1,0 +1,219 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-11-29",
+  "puzzleIndex": 89,
+  "puzzle": {
+    "letters": "tahioruy",
+    "required": "t",
+    "wordCount": 55,
+    "spangrams": [
+      "authority"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "to": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "Toward a place, person, or goal.",
+            "example": "We walked _____ the library."
+          },
+          {
+            "partOfSpeech": "adverb",
+            "definition": "Used before a verb to mean 'in order to'.",
+            "example": "I want _____ play outside."
+          }
+        ]
+      },
+      "trio": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "three people considered as a unit",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a musical composition for three performers",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "three performers or singers who perform together",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "rotary": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a road junction at which traffic streams circularly around a central island",
+            "example": "the accident blocked all traffic at the _____"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "relating to or characterized by rotation",
+            "example": "_____ dial"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "electrical converter consisting of a synchronous machine that converts alternating to direct current or vice versa",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "trout": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "flesh of any of several primarily freshwater game and food fishes",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any of various game and food fishes of cool fresh waters mostly smaller than typical salmons",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "auto": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a motor vehicle with four wheels",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "ratio": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the relation between things with respect to their comparative quantity, magnitude, or degree",
+            "example": "The _____ of the height and width of a square is 1."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the relative magnitudes of two quantities (usually expressed as a quotient)",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "tray": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "an open receptacle for holding, displaying, or serving articles or food",
+            "example": "I placed the food on the _____ and offered it to my guests."
+          }
+        ]
+      },
+      "hurt": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "feel physical pain",
+            "example": "Were you _____ after the accident?"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to hurt the feelings of",
+            "example": "They _____ me when they did not include me among their guests."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to give trouble or pain to",
+            "example": "This exercise will _____ your back."
+          }
+        ]
+      },
+      "throat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a passage resembling a throat in shape or function",
+            "example": "the _____ of the vase"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the passage to the stomach and lungs",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an opening in the vamp of a shoe at the instep",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "art",
+      "at",
+      "ata",
+      "ati",
+      "author",
+      "authority",
+      "auto",
+      "hart",
+      "hat",
+      "hit",
+      "hortatory",
+      "hot",
+      "hurt",
+      "hut",
+      "iota",
+      "it",
+      "oat",
+      "orator",
+      "out",
+      "rat",
+      "ratio",
+      "root",
+      "rot",
+      "rotary",
+      "rut",
+      "ruth",
+      "tar",
+      "tat",
+      "tattoo",
+      "taut",
+      "thai",
+      "that",
+      "thirty",
+      "thou",
+      "throat",
+      "thru",
+      "thu",
+      "thy",
+      "to",
+      "too",
+      "tooth",
+      "tot",
+      "tour",
+      "tout",
+      "toy",
+      "toyota",
+      "tray",
+      "tri",
+      "trio",
+      "trout",
+      "troy",
+      "truth",
+      "try",
+      "tyro",
+      "youth"
+    ]
+  }
+}
