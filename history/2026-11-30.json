@@ -1,0 +1,246 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-11-30",
+  "puzzleIndex": 0,
+  "puzzle": {
+    "letters": "edhnrtu",
+    "required": "e",
+    "wordCount": 68,
+    "spangrams": [
+      "thunder"
+    ],
+    "perfectSpangrams": [
+      "thunder"
+    ],
+    "hints": {
+      "the": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "The word you use before a specific thing.",
+            "example": "_____ dog ran across the yard."
+          }
+        ]
+      },
+      "reed": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a vibrator consisting of a thin strip of stiff material that vibrates to produce a tone when air streams over it",
+            "example": "The clarinetist fitted a new _____ onto the mouthpiece."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a musical instrument that sounds by means of a vibrating reed",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "tall woody perennial grasses with hollow slender stems especially of the genera Arundo and Phragmites",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "rent": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "let for money",
+            "example": "We _____ our apartment to friends while we were abroad"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an opening made forcibly as by pulling apart",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of rending or ripping or splitting something",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "thehun": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "need": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a condition requiring relief",
+            "example": "The nurse satisfied the patient's _____ for affection."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "anything that is necessary but lacking",
+            "example": "They had sufficient means to meet their simple _____."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "have or feel a need for",
+            "example": "always _____ friends and money"
+          }
+        ]
+      },
+      "tender": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "make tender or more tender as by marinating, pounding, or applying a tenderizer",
+            "example": "tenderize meat"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "mildly painful",
+            "example": "After getting my flu shot, I had a _____ spot on my arm."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "young and immature",
+            "example": "at a _____ age"
+          }
+        ]
+      },
+      "deter": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "try to prevent",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "turn away from by persuasion",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "nutten": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "runner": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person who is employed to deliver messages or documents",
+            "example": "They sent a _____ over with the contract."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a long narrow carpet",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "someone who travels on foot by running",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "tree": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a figure that branches from a single root",
+            "example": "genealogical _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "plant with trees",
+            "example": "this lot should be treed so that the house will be shaded in summer"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "deer",
+      "den",
+      "der",
+      "deter",
+      "deterrent",
+      "dude",
+      "due",
+      "eden",
+      "edt",
+      "end",
+      "ended",
+      "endure",
+      "ent",
+      "enter",
+      "entered",
+      "ere",
+      "err",
+      "ethernet",
+      "eur",
+      "he",
+      "heed",
+      "hen",
+      "her",
+      "here",
+      "hue",
+      "hundred",
+      "hunter",
+      "need",
+      "needed",
+      "net",
+      "nurture",
+      "nutten",
+      "red",
+      "reed",
+      "rend",
+      "render",
+      "rendered",
+      "rent",
+      "return",
+      "returned",
+      "rue",
+      "runner",
+      "tee",
+      "teen",
+      "teeth",
+      "ten",
+      "tend",
+      "tender",
+      "tenet",
+      "tent",
+      "tether",
+      "the",
+      "thee",
+      "thehun",
+      "then",
+      "there",
+      "three",
+      "thunder",
+      "tree",
+      "trend",
+      "true",
+      "tue",
+      "tune",
+      "tuner",
+      "turned",
+      "turner",
+      "under",
+      "une"
+    ]
+  }
+}

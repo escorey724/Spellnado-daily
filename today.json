@@ -1,219 +1,246 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-11-29",
-  "puzzleIndex": 89,
+  "date": "2026-11-30",
+  "puzzleIndex": 0,
   "puzzle": {
-    "letters": "tahioruy",
-    "required": "t",
-    "wordCount": 55,
+    "letters": "edhnrtu",
+    "required": "e",
+    "wordCount": 68,
     "spangrams": [
-      "authority"
+      "thunder"
     ],
-    "perfectSpangrams": [],
+    "perfectSpangrams": [
+      "thunder"
+    ],
     "hints": {
-      "at": {
+      "the": {
         "senses": [
           {
-            "partOfSpeech": "preposition",
-            "definition": "In a place or a time.",
-            "example": "Meet me _____ the park."
+            "partOfSpeech": "article",
+            "definition": "The word you use before a specific thing.",
+            "example": "_____ dog ran across the yard."
           }
         ]
       },
-      "to": {
-        "senses": [
-          {
-            "partOfSpeech": "preposition",
-            "definition": "Toward a place, person, or goal.",
-            "example": "We walked _____ the library."
-          },
-          {
-            "partOfSpeech": "adverb",
-            "definition": "Used before a verb to mean 'in order to'.",
-            "example": "I want _____ play outside."
-          }
-        ]
-      },
-      "trio": {
+      "reed": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "three people considered as a unit",
+            "definition": "a vibrator consisting of a thin strip of stiff material that vibrates to produce a tone when air streams over it",
+            "example": "The clarinetist fitted a new _____ onto the mouthpiece."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a musical instrument that sounds by means of a vibrating reed",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a musical composition for three performers",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "three performers or singers who perform together",
+            "definition": "tall woody perennial grasses with hollow slender stems especially of the genera Arundo and Phragmites",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "rotary": {
+      "rent": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "let for money",
+            "example": "We _____ our apartment to friends while we were abroad"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an opening made forcibly as by pulling apart",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of rending or ripping or splitting something",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "thehun": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "need": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a road junction at which traffic streams circularly around a central island",
-            "example": "the accident blocked all traffic at the _____"
+            "definition": "a condition requiring relief",
+            "example": "The nurse satisfied the patient's _____ for affection."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "anything that is necessary but lacking",
+            "example": "They had sufficient means to meet their simple _____."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "have or feel a need for",
+            "example": "always _____ friends and money"
+          }
+        ]
+      },
+      "tender": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "make tender or more tender as by marinating, pounding, or applying a tenderizer",
+            "example": "tenderize meat"
           },
           {
             "partOfSpeech": "adjective",
-            "definition": "relating to or characterized by rotation",
-            "example": "_____ dial"
+            "definition": "mildly painful",
+            "example": "After getting my flu shot, I had a _____ spot on my arm."
           },
           {
-            "partOfSpeech": "noun",
-            "definition": "electrical converter consisting of a synchronous machine that converts alternating to direct current or vice versa",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "adjective",
+            "definition": "young and immature",
+            "example": "at a _____ age"
           }
         ]
       },
-      "trout": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "flesh of any of several primarily freshwater game and food fishes",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "any of various game and food fishes of cool fresh waters mostly smaller than typical salmons",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "auto": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a motor vehicle with four wheels",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "ratio": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "the relation between things with respect to their comparative quantity, magnitude, or degree",
-            "example": "The _____ of the height and width of a square is 1."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the relative magnitudes of two quantities (usually expressed as a quotient)",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "tray": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "an open receptacle for holding, displaying, or serving articles or food",
-            "example": "I placed the food on the _____ and offered it to my guests."
-          }
-        ]
-      },
-      "hurt": {
+      "deter": {
         "senses": [
           {
             "partOfSpeech": "verb",
-            "definition": "feel physical pain",
-            "example": "Were you _____ after the accident?"
+            "definition": "try to prevent",
+            "example": "They will _____ after lunch."
           },
           {
             "partOfSpeech": "verb",
-            "definition": "to hurt the feelings of",
-            "example": "They _____ me when they did not include me among their guests."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to give trouble or pain to",
-            "example": "This exercise will _____ your back."
+            "definition": "turn away from by persuasion",
+            "example": "They will _____ after lunch."
           }
         ]
       },
-      "throat": {
+      "nutten": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "runner": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a passage resembling a throat in shape or function",
-            "example": "the _____ of the vase"
+            "definition": "a person who is employed to deliver messages or documents",
+            "example": "They sent a _____ over with the contract."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "the passage to the stomach and lungs",
+            "definition": "a long narrow carpet",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "an opening in the vamp of a shoe at the instep",
+            "definition": "someone who travels on foot by running",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "tree": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a figure that branches from a single root",
+            "example": "genealogical _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "plant with trees",
+            "example": "this lot should be treed so that the house will be shaded in summer"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown",
             "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "art",
-      "at",
-      "ata",
-      "ati",
-      "author",
-      "authority",
-      "auto",
-      "hart",
-      "hat",
-      "hit",
-      "hortatory",
-      "hot",
-      "hurt",
-      "hut",
-      "iota",
-      "it",
-      "oat",
-      "orator",
-      "out",
-      "rat",
-      "ratio",
-      "root",
-      "rot",
-      "rotary",
-      "rut",
-      "ruth",
-      "tar",
-      "tat",
-      "tattoo",
-      "taut",
-      "thai",
-      "that",
-      "thirty",
-      "thou",
-      "throat",
-      "thru",
-      "thu",
-      "thy",
-      "to",
-      "too",
-      "tooth",
-      "tot",
-      "tour",
-      "tout",
-      "toy",
-      "toyota",
-      "tray",
-      "tri",
-      "trio",
-      "trout",
-      "troy",
-      "truth",
-      "try",
-      "tyro",
-      "youth"
+      "deer",
+      "den",
+      "der",
+      "deter",
+      "deterrent",
+      "dude",
+      "due",
+      "eden",
+      "edt",
+      "end",
+      "ended",
+      "endure",
+      "ent",
+      "enter",
+      "entered",
+      "ere",
+      "err",
+      "ethernet",
+      "eur",
+      "he",
+      "heed",
+      "hen",
+      "her",
+      "here",
+      "hue",
+      "hundred",
+      "hunter",
+      "need",
+      "needed",
+      "net",
+      "nurture",
+      "nutten",
+      "red",
+      "reed",
+      "rend",
+      "render",
+      "rendered",
+      "rent",
+      "return",
+      "returned",
+      "rue",
+      "runner",
+      "tee",
+      "teen",
+      "teeth",
+      "ten",
+      "tend",
+      "tender",
+      "tenet",
+      "tent",
+      "tether",
+      "the",
+      "thee",
+      "thehun",
+      "then",
+      "there",
+      "three",
+      "thunder",
+      "tree",
+      "trend",
+      "true",
+      "tue",
+      "tune",
+      "tuner",
+      "turned",
+      "turner",
+      "under",
+      "une"
     ]
   }
 }
