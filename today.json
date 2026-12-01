@@ -1,125 +1,100 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-11-30",
-  "puzzleIndex": 0,
+  "date": "2026-12-01",
+  "puzzleIndex": 1,
   "puzzle": {
-    "letters": "edhnrtu",
+    "letters": "ednstu",
     "required": "e",
-    "wordCount": 68,
+    "wordCount": 57,
     "spangrams": [
-      "thunder"
+      "student",
+      "students"
     ],
-    "perfectSpangrams": [
-      "thunder"
-    ],
+    "perfectSpangrams": [],
     "hints": {
-      "the": {
+      "sudden": {
         "senses": [
           {
-            "partOfSpeech": "article",
-            "definition": "The word you use before a specific thing.",
-            "example": "_____ dog ran across the yard."
+            "partOfSpeech": "adjective",
+            "definition": "happening without warning or in a short space of time",
+            "example": "A _____ storm blew our solar panels right off the roof."
           }
         ]
       },
-      "reed": {
+      "sent": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a vibrator consisting of a thin strip of stiff material that vibrates to produce a tone when air streams over it",
-            "example": "The clarinetist fitted a new _____ onto the mouthpiece."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a musical instrument that sounds by means of a vibrating reed",
+            "definition": "100 senti equal 1 kroon in Estonia",
             "example": "The _____ was easy to notice."
           },
           {
-            "partOfSpeech": "noun",
-            "definition": "tall woody perennial grasses with hollow slender stems especially of the genera Arundo and Phragmites",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "adjective",
+            "definition": "caused or enabled to go or be conveyed or transmitted",
+            "example": "It was a _____ day."
           }
         ]
       },
-      "rent": {
+      "teens": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "let for money",
-            "example": "We _____ our apartment to friends while we were abroad"
-          },
-          {
             "partOfSpeech": "noun",
-            "definition": "an opening made forcibly as by pulling apart",
+            "definition": "all the numbers that end in -teen",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "the act of rending or ripping or splitting something",
+            "definition": "the time of life between the ages of 12 and 20",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "thehun": {
+      "uses": {
         "senses": [
           {
             "partOfSpeech": "",
-            "definition": "A 6-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ______"
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
           }
         ],
         "generic": true
       },
-      "need": {
+      "eden": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a condition requiring relief",
-            "example": "The nurse satisfied the patient's _____ for affection."
-          },
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "ended": {
+        "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "anything that is necessary but lacking",
-            "example": "They had sufficient means to meet their simple _____."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "have or feel a need for",
-            "example": "always _____ friends and money"
+            "partOfSpeech": "adjective",
+            "definition": "having come or been brought to a conclusion",
+            "example": "It was a _____ day."
           }
         ]
       },
-      "tender": {
+      "nest": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "make tender or more tender as by marinating, pounding, or applying a tenderizer",
-            "example": "tenderize meat"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "mildly painful",
-            "example": "After getting my flu shot, I had a _____ spot on my arm."
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "young and immature",
-            "example": "at a _____ age"
-          }
-        ]
-      },
-      "deter": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "try to prevent",
-            "example": "They will _____ after lunch."
+            "partOfSpeech": "noun",
+            "definition": "a gang of people (criminals or spies or terrorists) assembled in one locality",
+            "example": "a _____ of thieves"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "turn away from by persuasion",
-            "example": "They will _____ after lunch."
+            "definition": "fit together or fit inside",
+            "example": "_____ bowls"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "inhabit a nest, usually after building",
+            "example": "birds are _____ outside my window every Spring"
           }
         ]
       },
@@ -133,114 +108,98 @@
         ],
         "generic": true
       },
-      "runner": {
+      "used": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a person who is employed to deliver messages or documents",
-            "example": "They sent a _____ over with the contract."
+            "partOfSpeech": "adjective",
+            "definition": "employed in accomplishing something",
+            "example": "the principle of surprise is the most _____ and misused of all the principles of war- H.H.Arnold & I.C.Eaker"
           },
           {
-            "partOfSpeech": "noun",
-            "definition": "a long narrow carpet",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "adjective",
+            "definition": "previously used or owned by another",
+            "example": "bought a secondhand (or _____) car"
           },
           {
-            "partOfSpeech": "noun",
-            "definition": "someone who travels on foot by running",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "adjective",
+            "definition": "of persons",
+            "example": "It was a _____ day."
           }
         ]
       },
-      "tree": {
+      "teen": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a figure that branches from a single root",
-            "example": "genealogical _____"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "plant with trees",
-            "example": "this lot should be treed so that the house will be shaded in summer"
+            "partOfSpeech": "adjective",
+            "definition": "being of the age 13 through 19",
+            "example": "teenage mothers"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown",
+            "definition": "a juvenile between the onset of puberty and maturity",
             "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "deer",
       "den",
-      "der",
-      "deter",
-      "deterrent",
+      "dense",
+      "des",
+      "detest",
       "dude",
       "due",
       "eden",
+      "eds",
       "edt",
       "end",
       "ended",
-      "endure",
+      "ends",
       "ent",
-      "enter",
-      "entered",
-      "ere",
-      "err",
-      "ethernet",
-      "eur",
-      "he",
-      "heed",
-      "hen",
-      "her",
-      "here",
-      "hue",
-      "hundred",
-      "hunter",
+      "est",
       "need",
       "needed",
+      "needs",
+      "nest",
+      "nested",
       "net",
-      "nurture",
       "nutten",
-      "red",
-      "reed",
-      "rend",
-      "render",
-      "rendered",
-      "rent",
-      "return",
-      "returned",
-      "rue",
-      "runner",
+      "see",
+      "seed",
+      "seeds",
+      "seen",
+      "sees",
+      "sen",
+      "send",
+      "sends",
+      "sense",
+      "sent",
+      "set",
+      "sets",
+      "ste",
+      "student",
+      "students",
+      "sudden",
+      "sue",
+      "sunset",
+      "suse",
       "tee",
       "teen",
-      "teeth",
+      "teens",
       "ten",
       "tend",
-      "tender",
       "tenet",
       "tent",
-      "tether",
-      "the",
-      "thee",
-      "thehun",
-      "then",
-      "there",
-      "three",
-      "thunder",
-      "tree",
-      "trend",
-      "true",
+      "test",
+      "tested",
+      "tests",
       "tue",
       "tune",
-      "tuner",
-      "turned",
-      "turner",
-      "under",
-      "une"
+      "tunes",
+      "une",
+      "use",
+      "used",
+      "uses"
     ]
   }
 }
