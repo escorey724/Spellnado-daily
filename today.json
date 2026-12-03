@@ -1,205 +1,258 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-01",
-  "puzzleIndex": 1,
+  "date": "2026-12-02",
+  "puzzleIndex": 2,
   "puzzle": {
-    "letters": "ednstu",
-    "required": "e",
-    "wordCount": 57,
+    "letters": "aehrstv",
+    "required": "a",
+    "wordCount": 97,
     "spangrams": [
-      "student",
-      "students"
+      "harvest"
     ],
-    "perfectSpangrams": [],
+    "perfectSpangrams": [
+      "harvest"
+    ],
     "hints": {
-      "sudden": {
+      "a": {
         "senses": [
           {
-            "partOfSpeech": "adjective",
-            "definition": "happening without warning or in a short space of time",
-            "example": "A _____ storm blew our solar panels right off the roof."
-          }
-        ]
-      },
-      "sent": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "100 senti equal 1 kroon in Estonia",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "caused or enabled to go or be conveyed or transmitted",
-            "example": "It was a _____ day."
-          }
-        ]
-      },
-      "teens": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "all the numbers that end in -teen",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "the time of life between the ages of 12 and 20",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "start": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "To begin.",
+            "example": "We will _____ the game at noon."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The beginning of something.",
+            "example": "That was a solid _____ on the puzzle."
+          }
+        ]
+      },
+      "theta": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the 8th letter of the Greek alphabet",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "uses": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "eden": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "ended": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "having come or been brought to a conclusion",
-            "example": "It was a _____ day."
-          }
-        ]
-      },
-      "nest": {
+      "assets": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a gang of people (criminals or spies or terrorists) assembled in one locality",
-            "example": "a _____ of thieves"
+            "definition": "anything of material value or usefulness that is owned by a person or company",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "arts": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "studies intended to provide general knowledge and intellectual skills, rather than occupational or professional skills",
+            "example": "The college of _____ and sciences prepares many people for successful careers."
+          }
+        ]
+      },
+      "have": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "have left",
+            "example": "I _____ two years left"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "fit together or fit inside",
-            "example": "_____ bowls"
+            "definition": "be confronted with",
+            "example": "What do we _____ here?"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "inhabit a nest, usually after building",
-            "example": "birds are _____ outside my window every Spring"
+            "definition": "receive willingly something given or offered",
+            "example": "The only employer who would _____ them was the miller."
           }
         ]
       },
-      "nutten": {
+      "star": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 6-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ______"
-          }
-        ],
-        "generic": true
-      },
-      "used": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "employed in accomplishing something",
-            "example": "the principle of surprise is the most _____ and misused of all the principles of war- H.H.Arnold & I.C.Eaker"
+            "partOfSpeech": "verb",
+            "definition": "feature as the star",
+            "example": "The movie _____ Dustin Hoffman as an autistic man"
           },
           {
-            "partOfSpeech": "adjective",
-            "definition": "previously used or owned by another",
-            "example": "bought a secondhand (or _____) car"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "of persons",
-            "example": "It was a _____ day."
-          }
-        ]
-      },
-      "teen": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "being of the age 13 through 19",
-            "example": "teenage mothers"
+            "partOfSpeech": "verb",
+            "definition": "mark with an asterisk",
+            "example": "Linguists _____ unacceptable sentences"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a juvenile between the onset of puberty and maturity",
+            "definition": "an actor who plays a principal role",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "assert": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to state categorically",
+            "example": "I _____ my beliefs clearly."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to forcefully claim something to be true",
+            "example": "The letter _____ a free society."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to declare or affirm solemnly and formally as true",
+            "example": "The defendent _____ their alibi in court."
+          }
+        ]
+      },
+      "threat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "something that is a source of danger",
+            "example": "earthquakes are a constant _____ in Japan"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a warning that something unpleasant is imminent",
+            "example": "they were under _____ of arrest"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person who inspires fear or dread",
             "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "den",
-      "dense",
-      "des",
-      "detest",
-      "dude",
-      "due",
-      "eden",
-      "eds",
-      "edt",
-      "end",
-      "ended",
-      "ends",
-      "ent",
-      "est",
-      "need",
-      "needed",
-      "needs",
-      "nest",
-      "nested",
-      "net",
-      "nutten",
-      "see",
-      "seed",
-      "seeds",
-      "seen",
-      "sees",
-      "sen",
-      "send",
-      "sends",
-      "sense",
-      "sent",
-      "set",
-      "sets",
-      "ste",
-      "student",
-      "students",
-      "sudden",
-      "sue",
-      "sunset",
-      "suse",
-      "tee",
-      "teen",
-      "teens",
-      "ten",
-      "tend",
-      "tenet",
-      "tent",
-      "test",
-      "tested",
-      "tests",
-      "tue",
-      "tune",
-      "tunes",
-      "une",
-      "use",
-      "used",
-      "uses"
+      "a",
+      "ah",
+      "are",
+      "area",
+      "areas",
+      "arrest",
+      "art",
+      "arts",
+      "as",
+      "ash",
+      "assert",
+      "assess",
+      "asset",
+      "assets",
+      "at",
+      "ata",
+      "ate",
+      "attest",
+      "avatar",
+      "ave",
+      "ear",
+      "ears",
+      "earth",
+      "ease",
+      "east",
+      "easter",
+      "eat",
+      "era",
+      "estate",
+      "estates",
+      "ha",
+      "harass",
+      "hart",
+      "harvest",
+      "has",
+      "hash",
+      "hat",
+      "hate",
+      "hats",
+      "have",
+      "hear",
+      "heart",
+      "hearts",
+      "heat",
+      "heater",
+      "heath",
+      "heather",
+      "rah",
+      "rare",
+      "rat",
+      "rate",
+      "rates",
+      "rather",
+      "rats",
+      "rear",
+      "retreat",
+      "sas",
+      "sat",
+      "sate",
+      "save",
+      "saver",
+      "saves",
+      "sea",
+      "seas",
+      "seat",
+      "seats",
+      "share",
+      "shares",
+      "star",
+      "stars",
+      "start",
+      "starter",
+      "starts",
+      "stat",
+      "state",
+      "states",
+      "stats",
+      "tar",
+      "taste",
+      "tat",
+      "tea",
+      "tear",
+      "tears",
+      "that",
+      "thats",
+      "theater",
+      "theaters",
+      "theatre",
+      "theta",
+      "threat",
+      "threats",
+      "trash",
+      "traverse",
+      "treat",
+      "var",
+      "vast",
+      "vat"
     ]
   }
 }
