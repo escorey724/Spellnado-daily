@@ -1,258 +1,224 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-02",
-  "puzzleIndex": 2,
+  "date": "2026-12-03",
+  "puzzleIndex": 3,
   "puzzle": {
-    "letters": "aehrstv",
-    "required": "a",
-    "wordCount": 97,
+    "letters": "ieglnps",
+    "required": "i",
+    "wordCount": 67,
     "spangrams": [
-      "harvest"
+      "sleeping",
+      "spelling"
     ],
-    "perfectSpangrams": [
-      "harvest"
-    ],
+    "perfectSpangrams": [],
     "hints": {
-      "a": {
+      "i": {
         "senses": [
           {
-            "partOfSpeech": "article",
-            "definition": "One single thing, not a specific one.",
-            "example": "I saw _____ bird on the fence."
+            "partOfSpeech": "pronoun",
+            "definition": "The word you use when you talk about yourself.",
+            "example": "_____ like to read before bed."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "The first letter of the alphabet.",
-            "example": "The word apple starts with _____."
+            "definition": "The ninth letter of the alphabet.",
+            "example": "Dot the _____ in the word bird."
           }
         ]
       },
-      "at": {
+      "lien": {
         "senses": [
           {
-            "partOfSpeech": "preposition",
-            "definition": "In a place or a time.",
-            "example": "Meet me _____ the park."
-          }
-        ]
-      },
-      "start": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "To begin.",
-            "example": "We will _____ the game at noon."
+            "partOfSpeech": "noun",
+            "definition": "the right to take another's property if an obligation is not discharged",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "The beginning of something.",
-            "example": "That was a solid _____ on the puzzle."
-          }
-        ]
-      },
-      "theta": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "the 8th letter of the Greek alphabet",
+            "definition": "a large dark-red oval organ on the left side of the body between the stomach and the diaphragm",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "assets": {
+      "pine": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "anything of material value or usefulness that is owned by a person or company",
+            "definition": "a coniferous tree",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "have a desire for something or someone who is not present",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "lies": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "pipe": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "play on a pipe",
+            "example": "_____ a tune"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "trim with piping",
+            "example": "_____ the skirt"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "transport by pipeline",
+            "example": "_____ oil, water, and gas into the desert"
+          }
+        ]
+      },
+      "spin": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a short drive in a car",
+            "example": "I took the new car for a _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of rotating rapidly",
+            "example": "We gave the crank a _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a distinctive interpretation (especially as used by politicians to sway public opinion)",
+            "example": "the campaign put a favorable _____ on the story"
+          }
+        ]
+      },
+      "genesis": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a coming into being",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "arts": {
+      "pipes": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "signing": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "studies intended to provide general knowledge and intellectual skills, rather than occupational or professional skills",
-            "example": "The college of _____ and sciences prepares many people for successful careers."
-          }
-        ]
-      },
-      "have": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "have left",
-            "example": "I _____ two years left"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "be confronted with",
-            "example": "What do we _____ here?"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "receive willingly something given or offered",
-            "example": "The only employer who would _____ them was the miller."
-          }
-        ]
-      },
-      "star": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "feature as the star",
-            "example": "The movie _____ Dustin Hoffman as an autistic man"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "mark with an asterisk",
-            "example": "Linguists _____ unacceptable sentences"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "an actor who plays a principal role",
+            "definition": "language expressed by visible hand gestures",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "assert": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "to state categorically",
-            "example": "I _____ my beliefs clearly."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to forcefully claim something to be true",
-            "example": "The letter _____ a free society."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to declare or affirm solemnly and formally as true",
-            "example": "The defendent _____ their alibi in court."
-          }
-        ]
-      },
-      "threat": {
+      "spine": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "something that is a source of danger",
-            "example": "earthquakes are a constant _____ in Japan"
+            "definition": "the part of a book's cover that encloses the inner side of the book's pages and that faces outward when the book is shelved",
+            "example": "the title and author were printed on the _____ of the book"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a warning that something unpleasant is imminent",
-            "example": "they were under _____ of arrest"
+            "definition": "any sharply pointed projection",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a person who inspires fear or dread",
+            "definition": "a sharp rigid animal process or appendage",
             "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "a",
-      "ah",
-      "are",
-      "area",
-      "areas",
-      "arrest",
-      "art",
-      "arts",
-      "as",
-      "ash",
-      "assert",
-      "assess",
-      "asset",
-      "assets",
-      "at",
-      "ata",
-      "ate",
-      "attest",
-      "avatar",
-      "ave",
-      "ear",
-      "ears",
-      "earth",
-      "ease",
-      "east",
-      "easter",
-      "eat",
-      "era",
-      "estate",
-      "estates",
-      "ha",
-      "harass",
-      "hart",
-      "harvest",
-      "has",
-      "hash",
-      "hat",
-      "hate",
-      "hats",
-      "have",
-      "hear",
-      "heart",
-      "hearts",
-      "heat",
-      "heater",
-      "heath",
-      "heather",
-      "rah",
-      "rare",
-      "rat",
-      "rate",
-      "rates",
-      "rather",
-      "rats",
-      "rear",
-      "retreat",
-      "sas",
-      "sat",
-      "sate",
-      "save",
-      "saver",
-      "saves",
-      "sea",
-      "seas",
-      "seat",
-      "seats",
-      "share",
-      "shares",
-      "star",
-      "stars",
-      "start",
-      "starter",
-      "starts",
-      "stat",
-      "state",
-      "states",
-      "stats",
-      "tar",
-      "taste",
-      "tat",
-      "tea",
-      "tear",
-      "tears",
-      "that",
-      "thats",
-      "theater",
-      "theaters",
-      "theatre",
-      "theta",
-      "threat",
-      "threats",
-      "trash",
-      "traverse",
-      "treat",
-      "var",
-      "vast",
-      "vat"
+      "engine",
+      "engines",
+      "genesis",
+      "gig",
+      "gin",
+      "gis",
+      "i",
+      "ieee",
+      "iii",
+      "ill",
+      "illness",
+      "in",
+      "ing",
+      "inline",
+      "inn",
+      "inns",
+      "ins",
+      "ips",
+      "is",
+      "isle",
+      "isp",
+      "issn",
+      "lei",
+      "lie",
+      "lien",
+      "lies",
+      "lil",
+      "line",
+      "lines",
+      "lip",
+      "lips",
+      "nil",
+      "nine",
+      "nip",
+      "pi",
+      "pie",
+      "pig",
+      "pill",
+      "pills",
+      "pin",
+      "pine",
+      "ping",
+      "pins",
+      "pip",
+      "pipe",
+      "pipeline",
+      "pipes",
+      "psi",
+      "seeing",
+      "selling",
+      "sig",
+      "sign",
+      "signing",
+      "signs",
+      "sin",
+      "sing",
+      "singing",
+      "single",
+      "singles",
+      "sip",
+      "sis",
+      "sleeping",
+      "slip",
+      "spelling",
+      "spies",
+      "spin",
+      "spine"
     ]
   }
 }

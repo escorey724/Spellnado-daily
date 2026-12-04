@@ -1,0 +1,224 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-03",
+  "puzzleIndex": 3,
+  "puzzle": {
+    "letters": "ieglnps",
+    "required": "i",
+    "wordCount": 67,
+    "spangrams": [
+      "sleeping",
+      "spelling"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "i": {
+        "senses": [
+          {
+            "partOfSpeech": "pronoun",
+            "definition": "The word you use when you talk about yourself.",
+            "example": "_____ like to read before bed."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The ninth letter of the alphabet.",
+            "example": "Dot the _____ in the word bird."
+          }
+        ]
+      },
+      "lien": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the right to take another's property if an obligation is not discharged",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a large dark-red oval organ on the left side of the body between the stomach and the diaphragm",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "pine": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a coniferous tree",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "have a desire for something or someone who is not present",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "lies": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "pipe": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "play on a pipe",
+            "example": "_____ a tune"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "trim with piping",
+            "example": "_____ the skirt"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "transport by pipeline",
+            "example": "_____ oil, water, and gas into the desert"
+          }
+        ]
+      },
+      "spin": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a short drive in a car",
+            "example": "I took the new car for a _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of rotating rapidly",
+            "example": "We gave the crank a _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a distinctive interpretation (especially as used by politicians to sway public opinion)",
+            "example": "the campaign put a favorable _____ on the story"
+          }
+        ]
+      },
+      "genesis": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a coming into being",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "pipes": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "signing": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "language expressed by visible hand gestures",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "spine": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the part of a book's cover that encloses the inner side of the book's pages and that faces outward when the book is shelved",
+            "example": "the title and author were printed on the _____ of the book"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any sharply pointed projection",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a sharp rigid animal process or appendage",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "engine",
+      "engines",
+      "genesis",
+      "gig",
+      "gin",
+      "gis",
+      "i",
+      "ieee",
+      "iii",
+      "ill",
+      "illness",
+      "in",
+      "ing",
+      "inline",
+      "inn",
+      "inns",
+      "ins",
+      "ips",
+      "is",
+      "isle",
+      "isp",
+      "issn",
+      "lei",
+      "lie",
+      "lien",
+      "lies",
+      "lil",
+      "line",
+      "lines",
+      "lip",
+      "lips",
+      "nil",
+      "nine",
+      "nip",
+      "pi",
+      "pie",
+      "pig",
+      "pill",
+      "pills",
+      "pin",
+      "pine",
+      "ping",
+      "pins",
+      "pip",
+      "pipe",
+      "pipeline",
+      "pipes",
+      "psi",
+      "seeing",
+      "selling",
+      "sig",
+      "sign",
+      "signing",
+      "signs",
+      "sin",
+      "sing",
+      "singing",
+      "single",
+      "singles",
+      "sip",
+      "sis",
+      "sleeping",
+      "slip",
+      "spelling",
+      "spies",
+      "spin",
+      "spine"
+    ]
+  }
+}
