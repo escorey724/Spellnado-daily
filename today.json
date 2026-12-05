@@ -1,178 +1,227 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-04",
-  "puzzleIndex": 4,
+  "date": "2026-12-05",
+  "puzzleIndex": 5,
   "puzzle": {
-    "letters": "abilry",
-    "required": "a",
-    "wordCount": 20,
+    "letters": "ighlnt",
+    "required": "i",
+    "wordCount": 32,
     "spangrams": [
-      "library"
+      "lighting",
+      "lightning"
     ],
     "perfectSpangrams": [],
     "hints": {
-      "a": {
+      "i": {
         "senses": [
           {
-            "partOfSpeech": "article",
-            "definition": "One single thing, not a specific one.",
-            "example": "I saw _____ bird on the fence."
+            "partOfSpeech": "pronoun",
+            "definition": "The word you use when you talk about yourself.",
+            "example": "_____ like to read before bed."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "The first letter of the alphabet.",
-            "example": "The word apple starts with _____."
+            "definition": "The ninth letter of the alphabet.",
+            "example": "Dot the _____ in the word bird."
           }
         ]
       },
-      "bali": {
+      "tight": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
+            "partOfSpeech": "adjective",
+            "definition": "packed closely together",
+            "example": "they stood in a _____ little group"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "affected by scarcity and expensive to borrow",
+            "example": "_____ money"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "of such close construction as to be impermeable",
+            "example": "a _____ roof"
           }
-        ],
-        "generic": true
+        ]
       },
-      "arabia": {
+      "thin": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 6-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ______"
+            "partOfSpeech": "verb",
+            "definition": "to lose thickness",
+            "example": "My hair is thinning."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to take off weight",
+            "example": "I am thinning nicely thanks to my new diet."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to make thin or thinner",
+            "example": "We should _____ out the herd."
           }
-        ],
-        "generic": true
+        ]
       },
-      "rally": {
+      "thing": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "the feat of mustering strength for a renewed effort",
-            "example": "The team started a _____ in the final minutes of the game."
+            "definition": "an event",
+            "example": "a funny _____ happened on the way to the..."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "an automobile race run over public roads",
+            "definition": "an action",
+            "example": "how could you do such a _____?"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an artifact",
+            "example": "how does this _____ work?"
+          }
+        ]
+      },
+      "till": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "work land as by ploughing, harrowing, and manuring, in order to make it ready for cultivation",
+            "example": "_____ the soil"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a strongbox for holding cash",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a large gathering of people intended to arouse enthusiasm",
+            "definition": "a treasury for government funds",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "array": {
+      "hill": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "an impressive display",
-            "example": "it was a bewildering _____ of books"
+            "definition": "a local and well-defined elevation of the land",
+            "example": "they loved to roam the _____ of West Virginia"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "an orderly arrangement",
-            "example": "an _____ of troops in battle order"
+            "definition": "structure consisting of an artificial heap or bank usually of earth or stones",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "verb",
-            "definition": "to lay out orderly or logically in a line or as if in a line",
-            "example": "We _____ all the parts before assembly."
+            "definition": "form into a hill",
+            "example": "They will _____ after lunch."
           }
         ]
       },
-      "arab": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "rail": {
+      "light": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "short for railway",
-            "example": "We traveled by _____."
+            "definition": "public awareness",
+            "example": "it brought the scandal to _____"
           },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an illuminated area",
+            "example": "I stepped into the _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a visual warning signal",
+            "example": "they saw the _____ of the beacon"
+          }
+        ]
+      },
+      "high": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a high place",
+            "example": "they stood on _____ and observed the countryside"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a state of sustained elation",
+            "example": "I'm on a permanent _____ these days"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a lofty level or position or degree",
+            "example": "summer temperatures reached an all-time _____"
+          }
+        ]
+      },
+      "hitting": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of contacting one thing with another",
+            "example": "repeated _____ raised a large bruise"
+          }
+        ]
+      },
+      "hint": {
+        "senses": [
           {
             "partOfSpeech": "verb",
-            "definition": "lay with rails",
-            "example": "hundreds of miles were _____ out here"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "enclose with rails",
-            "example": "_____ in the old graves"
-          }
-        ]
-      },
-      "ball": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a compact mass",
-            "example": "A _____ of mud caught them on the shoulder."
+            "definition": "drop a hint",
+            "example": "intimate by a _____"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "an object with a spherical shape",
-            "example": "a _____ of fire"
+            "definition": "a slight indication",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a pitch that is not in the strike zone",
-            "example": "The pitcher threw nine straight _____ before being yanked from the game."
-          }
-        ]
-      },
-      "baby": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a very young mammal",
-            "example": "_____ rabbits"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a project of personal concern to someone",
-            "example": "I know this project is your _____."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the youngest member of a group (not necessarily young)",
-            "example": "the _____ of the family"
+            "definition": "an indirect suggestion",
+            "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "a",
-      "ail",
-      "air",
-      "all",
-      "arab",
-      "arabia",
-      "array",
-      "baby",
-      "bali",
-      "ball",
-      "bar",
-      "bay",
-      "bra",
-      "lab",
-      "lay",
-      "library",
-      "rail",
-      "rally",
-      "ray",
-      "yay"
+      "gig",
+      "gin",
+      "git",
+      "hi",
+      "high",
+      "highlight",
+      "hill",
+      "hint",
+      "hit",
+      "hitting",
+      "i",
+      "iii",
+      "ill",
+      "in",
+      "ing",
+      "inn",
+      "int",
+      "it",
+      "light",
+      "lighting",
+      "lightning",
+      "lil",
+      "lit",
+      "night",
+      "nil",
+      "nit",
+      "thin",
+      "thing",
+      "tight",
+      "til",
+      "till",
+      "tin"
     ]
   }
 }
