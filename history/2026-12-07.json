@@ -1,0 +1,209 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-07",
+  "puzzleIndex": 7,
+  "puzzle": {
+    "letters": "seirtw",
+    "required": "s",
+    "wordCount": 47,
+    "spangrams": [
+      "writers",
+      "writes"
+    ],
+    "perfectSpangrams": [
+      "writes"
+    ],
+    "hints": {
+      "sisters": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 7-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _______"
+          }
+        ],
+        "generic": true
+      },
+      "swiss": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "tires": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "west": {
+        "senses": [
+          {
+            "partOfSpeech": "adverb",
+            "definition": "to, toward, or in the west",
+            "example": "we moved _____ to Arizona"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the cardinal compass point that is a 270 degrees",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a location in the western part of a country, region, or city",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "sees": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "resist": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "withstand the force of something",
+            "example": "The trees _____ her"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "refuse to comply",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "elude, especially in a baffling way",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "sets": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "wise": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a way of doing or being",
+            "example": "in no _____"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "having or prompted by wisdom or discernment",
+            "example": "a _____ leader"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "improperly forward or bold",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "strew": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "spread by scattering ('straw' is archaic)",
+            "example": "_____ toys all over the carpet"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "cover",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "stress": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "special emphasis attached to something",
+            "example": "the _____ was more on accuracy than on speed"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "difficulty that causes worry or emotional tension",
+            "example": "They took some time to regroup and clear their minds of the _____ and strains of life."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the relative prominence of a syllable or musical note, especially with regard to stress or pitch",
+            "example": "I put the _____ on the wrong syllable and was misunderstood."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "est",
+      "is",
+      "ist",
+      "its",
+      "res",
+      "reset",
+      "resist",
+      "rest",
+      "rise",
+      "see",
+      "sees",
+      "ser",
+      "series",
+      "set",
+      "sets",
+      "sew",
+      "sir",
+      "sis",
+      "sister",
+      "sisters",
+      "sit",
+      "site",
+      "sites",
+      "sri",
+      "ste",
+      "str",
+      "street",
+      "streets",
+      "stress",
+      "strew",
+      "sweet",
+      "swiss",
+      "terse",
+      "test",
+      "tests",
+      "ties",
+      "tires",
+      "trees",
+      "tries",
+      "twist",
+      "west",
+      "wires",
+      "wise",
+      "wrest",
+      "wrist",
+      "writers",
+      "writes"
+    ]
+  }
+}
