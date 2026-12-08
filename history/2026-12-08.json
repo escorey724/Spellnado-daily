@@ -1,0 +1,260 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-08",
+  "puzzleIndex": 8,
+  "puzzle": {
+    "letters": "acehrt",
+    "required": "a",
+    "wordCount": 73,
+    "spangrams": [
+      "character",
+      "charter",
+      "teacher"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "threat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "something that is a source of danger",
+            "example": "earthquakes are a constant _____ in Japan"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a warning that something unpleasant is imminent",
+            "example": "they were under _____ of arrest"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person who inspires fear or dread",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "catch": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the quantity that was caught",
+            "example": "the _____ was only 10 fish"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of catching an object with the hands",
+            "example": "The outfielder made the _____ with their ungloved hand."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a drawback or difficulty that is not readily evident",
+            "example": "it sounds good but what's the _____?"
+          }
+        ]
+      },
+      "chart": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to plan in detail",
+            "example": "Bush is _____ a course to destroy Saddam Hussein"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to make a chart of",
+            "example": "_____ the territory"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to represent by means of a graph",
+            "example": "_____ the data"
+          }
+        ]
+      },
+      "chat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "an informal conversation",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "birds having a chattering call",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "songbirds having a chattering call",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "that": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "rate": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a magnitude or frequency relative to a time unit",
+            "example": "they traveled at a _____ of 55 miles per hour"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "amount of a charge or payment relative to some basis",
+            "example": "a 10-minute phone call at that _____ would cost $5"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a quantity or amount or measure considered as a proportion of another quantity or amount or measure",
+            "example": "the literacy _____"
+          }
+        ]
+      },
+      "arch": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a passageway under a curved masonry construction",
+            "example": "they built a triumphal _____ to memorialize their victory"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a curved masonry construction for spanning an opening and supporting the weight above it",
+            "example": "_____ were used to hold up ancient aqueducts."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to form an arch or curve",
+            "example": "The dancer's back _____."
+          }
+        ]
+      },
+      "cheat": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to engage in deceitful behavior",
+            "example": "You tried to _____ me!"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to deprive somebody of something by deceit",
+            "example": "No one _____ at this poker game and lives to tell about it."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a deception for profit to yourself",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "acc",
+      "ace",
+      "acer",
+      "acre",
+      "act",
+      "ah",
+      "arc",
+      "arch",
+      "are",
+      "area",
+      "art",
+      "at",
+      "ata",
+      "ate",
+      "attach",
+      "attract",
+      "cache",
+      "car",
+      "care",
+      "career",
+      "cart",
+      "carter",
+      "cat",
+      "catch",
+      "char",
+      "character",
+      "chart",
+      "charter",
+      "chat",
+      "cheat",
+      "create",
+      "each",
+      "ear",
+      "earth",
+      "eat",
+      "era",
+      "ha",
+      "hart",
+      "hat",
+      "hate",
+      "hear",
+      "heart",
+      "heat",
+      "heater",
+      "heath",
+      "heather",
+      "race",
+      "rah",
+      "rare",
+      "rat",
+      "rate",
+      "rather",
+      "rca",
+      "reach",
+      "rear",
+      "retract",
+      "retreat",
+      "tar",
+      "tat",
+      "tea",
+      "teach",
+      "teacher",
+      "tear",
+      "terrace",
+      "that",
+      "theater",
+      "theatre",
+      "theta",
+      "threat",
+      "trace",
+      "tract",
+      "treat"
+    ]
+  }
+}

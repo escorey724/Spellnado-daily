@@ -1,70 +1,119 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-07",
-  "puzzleIndex": 7,
+  "date": "2026-12-08",
+  "puzzleIndex": 8,
   "puzzle": {
-    "letters": "seirtw",
-    "required": "s",
-    "wordCount": 47,
+    "letters": "acehrt",
+    "required": "a",
+    "wordCount": 73,
     "spangrams": [
-      "writers",
-      "writes"
+      "character",
+      "charter",
+      "teacher"
     ],
-    "perfectSpangrams": [
-      "writes"
-    ],
+    "perfectSpangrams": [],
     "hints": {
-      "sisters": {
+      "a": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 7-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _______"
-          }
-        ],
-        "generic": true
-      },
-      "swiss": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 5-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _____"
-          }
-        ],
-        "generic": true
-      },
-      "tires": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 5-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _____"
-          }
-        ],
-        "generic": true
-      },
-      "west": {
-        "senses": [
-          {
-            "partOfSpeech": "adverb",
-            "definition": "to, toward, or in the west",
-            "example": "we moved _____ to Arizona"
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "the cardinal compass point that is a 270 degrees",
-            "example": "The _____ was easy to notice."
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "threat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "something that is a source of danger",
+            "example": "earthquakes are a constant _____ in Japan"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a location in the western part of a country, region, or city",
+            "definition": "a warning that something unpleasant is imminent",
+            "example": "they were under _____ of arrest"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person who inspires fear or dread",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "sees": {
+      "catch": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the quantity that was caught",
+            "example": "the _____ was only 10 fish"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of catching an object with the hands",
+            "example": "The outfielder made the _____ with their ungloved hand."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a drawback or difficulty that is not readily evident",
+            "example": "it sounds good but what's the _____?"
+          }
+        ]
+      },
+      "chart": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to plan in detail",
+            "example": "Bush is _____ a course to destroy Saddam Hussein"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to make a chart of",
+            "example": "_____ the territory"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to represent by means of a graph",
+            "example": "_____ the data"
+          }
+        ]
+      },
+      "chat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "an informal conversation",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "birds having a chattering call",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "songbirds having a chattering call",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "that": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -74,136 +123,138 @@
         ],
         "generic": true
       },
-      "resist": {
+      "rate": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "withstand the force of something",
-            "example": "The trees _____ her"
+            "partOfSpeech": "noun",
+            "definition": "a magnitude or frequency relative to a time unit",
+            "example": "they traveled at a _____ of 55 miles per hour"
           },
           {
-            "partOfSpeech": "verb",
-            "definition": "refuse to comply",
-            "example": "They will _____ after lunch."
+            "partOfSpeech": "noun",
+            "definition": "amount of a charge or payment relative to some basis",
+            "example": "a 10-minute phone call at that _____ would cost $5"
           },
           {
-            "partOfSpeech": "verb",
-            "definition": "elude, especially in a baffling way",
-            "example": "They will _____ after lunch."
+            "partOfSpeech": "noun",
+            "definition": "a quantity or amount or measure considered as a proportion of another quantity or amount or measure",
+            "example": "the literacy _____"
           }
         ]
       },
-      "sets": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "wise": {
+      "arch": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a way of doing or being",
-            "example": "in no _____"
+            "definition": "a passageway under a curved masonry construction",
+            "example": "they built a triumphal _____ to memorialize their victory"
           },
           {
-            "partOfSpeech": "adjective",
-            "definition": "having or prompted by wisdom or discernment",
-            "example": "a _____ leader"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "improperly forward or bold",
-            "example": "It was a _____ day."
-          }
-        ]
-      },
-      "strew": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "spread by scattering ('straw' is archaic)",
-            "example": "_____ toys all over the carpet"
+            "partOfSpeech": "noun",
+            "definition": "a curved masonry construction for spanning an opening and supporting the weight above it",
+            "example": "_____ were used to hold up ancient aqueducts."
           },
           {
             "partOfSpeech": "verb",
-            "definition": "cover",
-            "example": "They will _____ after lunch."
+            "definition": "to form an arch or curve",
+            "example": "The dancer's back _____."
           }
         ]
       },
-      "stress": {
+      "cheat": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "special emphasis attached to something",
-            "example": "the _____ was more on accuracy than on speed"
+            "partOfSpeech": "verb",
+            "definition": "to engage in deceitful behavior",
+            "example": "You tried to _____ me!"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to deprive somebody of something by deceit",
+            "example": "No one _____ at this poker game and lives to tell about it."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "difficulty that causes worry or emotional tension",
-            "example": "They took some time to regroup and clear their minds of the _____ and strains of life."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the relative prominence of a syllable or musical note, especially with regard to stress or pitch",
-            "example": "I put the _____ on the wrong syllable and was misunderstood."
+            "definition": "a deception for profit to yourself",
+            "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "est",
-      "is",
-      "ist",
-      "its",
-      "res",
-      "reset",
-      "resist",
-      "rest",
-      "rise",
-      "see",
-      "sees",
-      "ser",
-      "series",
-      "set",
-      "sets",
-      "sew",
-      "sir",
-      "sis",
-      "sister",
-      "sisters",
-      "sit",
-      "site",
-      "sites",
-      "sri",
-      "ste",
-      "str",
-      "street",
-      "streets",
-      "stress",
-      "strew",
-      "sweet",
-      "swiss",
-      "terse",
-      "test",
-      "tests",
-      "ties",
-      "tires",
-      "trees",
-      "tries",
-      "twist",
-      "west",
-      "wires",
-      "wise",
-      "wrest",
-      "wrist",
-      "writers",
-      "writes"
+      "a",
+      "acc",
+      "ace",
+      "acer",
+      "acre",
+      "act",
+      "ah",
+      "arc",
+      "arch",
+      "are",
+      "area",
+      "art",
+      "at",
+      "ata",
+      "ate",
+      "attach",
+      "attract",
+      "cache",
+      "car",
+      "care",
+      "career",
+      "cart",
+      "carter",
+      "cat",
+      "catch",
+      "char",
+      "character",
+      "chart",
+      "charter",
+      "chat",
+      "cheat",
+      "create",
+      "each",
+      "ear",
+      "earth",
+      "eat",
+      "era",
+      "ha",
+      "hart",
+      "hat",
+      "hate",
+      "hear",
+      "heart",
+      "heat",
+      "heater",
+      "heath",
+      "heather",
+      "race",
+      "rah",
+      "rare",
+      "rat",
+      "rate",
+      "rather",
+      "rca",
+      "reach",
+      "rear",
+      "retract",
+      "retreat",
+      "tar",
+      "tat",
+      "tea",
+      "teach",
+      "teacher",
+      "tear",
+      "terrace",
+      "that",
+      "theater",
+      "theatre",
+      "theta",
+      "threat",
+      "trace",
+      "tract",
+      "treat"
     ]
   }
 }
