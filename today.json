@@ -1,18 +1,22 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-08",
-  "puzzleIndex": 8,
+  "date": "2026-12-09",
+  "puzzleIndex": 9,
   "puzzle": {
-    "letters": "acehrt",
+    "letters": "adeginr",
     "required": "a",
-    "wordCount": 73,
+    "wordCount": 91,
     "spangrams": [
-      "character",
-      "charter",
-      "teacher"
+      "drainage",
+      "gardening",
+      "ingrained",
+      "reading",
+      "regarding"
     ],
-    "perfectSpangrams": [],
+    "perfectSpangrams": [
+      "reading"
+    ],
     "hints": {
       "a": {
         "senses": [
@@ -28,233 +32,201 @@
           }
         ]
       },
-      "at": {
+      "an": {
         "senses": [
           {
-            "partOfSpeech": "preposition",
-            "definition": "In a place or a time.",
-            "example": "Meet me _____ the park."
+            "partOfSpeech": "article",
+            "definition": "A word like 'a', used before a vowel sound.",
+            "example": "She ate _____ apple."
           }
         ]
       },
-      "threat": {
+      "and": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "something that is a source of danger",
-            "example": "earthquakes are a constant _____ in Japan"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a warning that something unpleasant is imminent",
-            "example": "they were under _____ of arrest"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a person who inspires fear or dread",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "conjunction",
+            "definition": "A word that joins two things together.",
+            "example": "Peanut butter _____ jelly."
           }
         ]
       },
-      "catch": {
+      "dead": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "the quantity that was caught",
-            "example": "the _____ was only 10 fish"
+            "partOfSpeech": "adjective",
+            "definition": "No longer living.",
+            "example": "In fall, the _____ leaves blow across the yard."
           },
           {
-            "partOfSpeech": "noun",
-            "definition": "the act of catching an object with the hands",
-            "example": "The outfielder made the _____ with their ungloved hand."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a drawback or difficulty that is not readily evident",
-            "example": "it sounds good but what's the _____?"
+            "partOfSpeech": "adjective",
+            "definition": "Not working or out of power.",
+            "example": "The flashlight is _____ because the batteries ran out."
           }
         ]
       },
-      "chart": {
+      "rain": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "to plan in detail",
-            "example": "Bush is _____ a course to destroy Saddam Hussein"
+            "partOfSpeech": "noun",
+            "definition": "Water that falls from clouds.",
+            "example": "The _____ fell on the roof all afternoon."
           },
           {
             "partOfSpeech": "verb",
-            "definition": "to make a chart of",
-            "example": "_____ the territory"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to represent by means of a graph",
-            "example": "_____ the data"
+            "definition": "When water falls from the sky.",
+            "example": "It might _____ during the picnic."
           }
         ]
       },
-      "chat": {
+      "read": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "To look at words and understand them.",
+            "example": "I like to _____ a book at night."
+          }
+        ]
+      },
+      "adage": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "an informal conversation",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "birds having a chattering call",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "songbirds having a chattering call",
+            "definition": "a condensed but memorable saying embodying some important fact of experience that is taken as true by many people",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "that": {
+      "grande": {
         "senses": [
           {
             "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
           }
         ],
         "generic": true
       },
-      "rate": {
+      "grain": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a magnitude or frequency relative to a time unit",
-            "example": "they traveled at a _____ of 55 miles per hour"
+            "definition": "1/60 dram",
+            "example": "equals an avoirdupois _____ or 64.799 milligrams"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "amount of a charge or payment relative to some basis",
-            "example": "a 10-minute phone call at that _____ would cost $5"
+            "definition": "1/7000 pound",
+            "example": "equals a troy _____ or 64.799 milligrams"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a quantity or amount or measure considered as a proportion of another quantity or amount or measure",
-            "example": "the literacy _____"
+            "definition": "a cereal grass",
+            "example": "wheat is a _____ that is grown in Kansas"
           }
         ]
       },
-      "arch": {
+      "again": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a passageway under a curved masonry construction",
-            "example": "they built a triumphal _____ to memorialize their victory"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a curved masonry construction for spanning an opening and supporting the weight above it",
-            "example": "_____ were used to hold up ancient aqueducts."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to form an arch or curve",
-            "example": "The dancer's back _____."
-          }
-        ]
-      },
-      "cheat": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "to engage in deceitful behavior",
-            "example": "You tried to _____ me!"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to deprive somebody of something by deceit",
-            "example": "No one _____ at this poker game and lives to tell about it."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a deception for profit to yourself",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "adverb",
+            "definition": "anew or once more",
+            "example": "They tried _____, and finally succeeded."
           }
         ]
       }
     },
     "answers": [
       "a",
-      "acc",
-      "ace",
-      "acer",
-      "acre",
-      "act",
-      "ah",
-      "arc",
-      "arch",
+      "ad",
+      "adage",
+      "add",
+      "added",
+      "adding",
+      "again",
+      "age",
+      "aged",
+      "agenda",
+      "aging",
+      "agrarian",
+      "agree",
+      "agreed",
+      "aid",
+      "air",
+      "an",
+      "and",
+      "anger",
       "are",
       "area",
-      "art",
-      "at",
-      "ata",
-      "ate",
-      "attach",
-      "attract",
-      "cache",
-      "car",
-      "care",
-      "career",
-      "cart",
-      "carter",
-      "cat",
-      "catch",
-      "char",
-      "character",
-      "chart",
-      "charter",
-      "chat",
-      "cheat",
-      "create",
-      "each",
+      "arena",
+      "arg",
+      "arid",
+      "arrange",
+      "arranged",
+      "dad",
+      "danger",
+      "dare",
+      "dead",
+      "dean",
+      "dear",
+      "dna",
+      "drag",
+      "drain",
+      "drainage",
       "ear",
-      "earth",
-      "eat",
+      "earn",
+      "earned",
+      "earning",
+      "endangered",
+      "engage",
+      "engaged",
+      "engaging",
       "era",
-      "ha",
-      "hart",
-      "hat",
-      "hate",
-      "hear",
-      "heart",
-      "heat",
-      "heater",
-      "heath",
-      "heather",
-      "race",
-      "rah",
+      "gad",
+      "gag",
+      "gage",
+      "gain",
+      "gained",
+      "gang",
+      "garage",
+      "garden",
+      "gardening",
+      "garner",
+      "gear",
+      "grad",
+      "grade",
+      "grain",
+      "grand",
+      "grande",
+      "idea",
+      "inane",
+      "indian",
+      "ingrained",
+      "nadir",
+      "nag",
+      "near",
+      "niagara",
+      "rad",
+      "radar",
+      "rag",
+      "rage",
+      "raid",
+      "rain",
+      "ran",
+      "rand",
+      "range",
+      "ranger",
+      "ranging",
       "rare",
-      "rat",
-      "rate",
-      "rather",
-      "rca",
-      "reach",
+      "read",
+      "reader",
+      "reading",
       "rear",
-      "retract",
-      "retreat",
-      "tar",
-      "tat",
-      "tea",
-      "teach",
-      "teacher",
-      "tear",
-      "terrace",
-      "that",
-      "theater",
-      "theatre",
-      "theta",
-      "threat",
-      "trace",
-      "tract",
-      "treat"
+      "regard",
+      "regarded",
+      "regarding",
+      "reggae",
+      "renegade",
+      "rna"
     ]
   }
 }
