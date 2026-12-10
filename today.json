@@ -1,22 +1,16 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-09",
-  "puzzleIndex": 9,
+  "date": "2026-12-10",
+  "puzzleIndex": 10,
   "puzzle": {
-    "letters": "adeginr",
+    "letters": "aehrtw",
     "required": "a",
-    "wordCount": 91,
+    "wordCount": 52,
     "spangrams": [
-      "drainage",
-      "gardening",
-      "ingrained",
-      "reading",
-      "regarding"
+      "weather"
     ],
-    "perfectSpangrams": [
-      "reading"
-    ],
+    "perfectSpangrams": [],
     "hints": {
       "a": {
         "senses": [
@@ -32,201 +26,201 @@
           }
         ]
       },
-      "an": {
+      "at": {
         "senses": [
           {
-            "partOfSpeech": "article",
-            "definition": "A word like 'a', used before a vowel sound.",
-            "example": "She ate _____ apple."
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
           }
         ]
       },
-      "and": {
-        "senses": [
-          {
-            "partOfSpeech": "conjunction",
-            "definition": "A word that joins two things together.",
-            "example": "Peanut butter _____ jelly."
-          }
-        ]
-      },
-      "dead": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "No longer living.",
-            "example": "In fall, the _____ leaves blow across the yard."
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "Not working or out of power.",
-            "example": "The flashlight is _____ because the batteries ran out."
-          }
-        ]
-      },
-      "rain": {
+      "heart": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "Water that falls from clouds.",
-            "example": "The _____ fell on the roof all afternoon."
+            "definition": "the locus of feelings and intuitions",
+            "example": "in your _____ you know it is true"
           },
           {
-            "partOfSpeech": "verb",
-            "definition": "When water falls from the sky.",
-            "example": "It might _____ during the picnic."
-          }
-        ]
-      },
-      "read": {
-        "senses": [
+            "partOfSpeech": "noun",
+            "definition": "an inclination or tendency of a certain kind",
+            "example": "I had a change of _____."
+          },
           {
-            "partOfSpeech": "verb",
-            "definition": "To look at words and understand them.",
-            "example": "I like to _____ a book at night."
+            "partOfSpeech": "noun",
+            "definition": "a firm rather dry variety meat (usually beef or veal)",
+            "example": "a five-pound beef _____ will serve six"
           }
         ]
       },
-      "adage": {
+      "wheat": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a condensed but memorable saying embodying some important fact of experience that is taken as true by many people",
+            "definition": "a variable yellow tint",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "grains of common wheat",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "annual or biennial grass having erect flower spikes and light brown grains",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "grande": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 6-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ______"
-          }
-        ],
-        "generic": true
-      },
-      "grain": {
+      "threat": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "1/60 dram",
-            "example": "equals an avoirdupois _____ or 64.799 milligrams"
+            "definition": "something that is a source of danger",
+            "example": "earthquakes are a constant _____ in Japan"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "1/7000 pound",
-            "example": "equals a troy _____ or 64.799 milligrams"
+            "definition": "a warning that something unpleasant is imminent",
+            "example": "they were under _____ of arrest"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a cereal grass",
-            "example": "wheat is a _____ that is grown in Kansas"
+            "definition": "a person who inspires fear or dread",
+            "example": "The _____ was easy to notice."
           }
         ]
       },
-      "again": {
+      "wear": {
         "senses": [
           {
-            "partOfSpeech": "adverb",
-            "definition": "anew or once more",
-            "example": "They tried _____, and finally succeeded."
+            "partOfSpeech": "noun",
+            "definition": "impairment resulting from long use",
+            "example": "the tires showed uneven _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of having on your person as a covering or adornment",
+            "example": "They bought it for everyday _____."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be dressed in",
+            "example": "They were _____ yellow that day."
+          }
+        ]
+      },
+      "theta": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the 8th letter of the Greek alphabet",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "heat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "utility to warm a building",
+            "example": "the _____ system wasn't working"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "provide with heat",
+            "example": "_____ the house"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "make hot or hotter",
+            "example": "the sun _____ the oceans"
+          }
+        ]
+      },
+      "hart": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a male deer, especially an adult male red deer",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "hear": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "receive a communication from someone",
+            "example": "We heard nothing from our son for five years"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "examine or hear evidence or a case by judicial process",
+            "example": "The jury had heard all the evidence."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "listen and pay attention",
+            "example": "They will _____ after lunch."
           }
         ]
       }
     },
     "answers": [
       "a",
-      "ad",
-      "adage",
-      "add",
-      "added",
-      "adding",
-      "again",
-      "age",
-      "aged",
-      "agenda",
-      "aging",
-      "agrarian",
-      "agree",
-      "agreed",
-      "aid",
-      "air",
-      "an",
-      "and",
-      "anger",
+      "ah",
       "are",
       "area",
-      "arena",
-      "arg",
-      "arid",
-      "arrange",
-      "arranged",
-      "dad",
-      "danger",
-      "dare",
-      "dead",
-      "dean",
-      "dear",
-      "dna",
-      "drag",
-      "drain",
-      "drainage",
+      "art",
+      "at",
+      "ata",
+      "ate",
+      "aware",
+      "awe",
       "ear",
-      "earn",
-      "earned",
-      "earning",
-      "endangered",
-      "engage",
-      "engaged",
-      "engaging",
+      "earth",
+      "eat",
       "era",
-      "gad",
-      "gag",
-      "gage",
-      "gain",
-      "gained",
-      "gang",
-      "garage",
-      "garden",
-      "gardening",
-      "garner",
-      "gear",
-      "grad",
-      "grade",
-      "grain",
-      "grand",
-      "grande",
-      "idea",
-      "inane",
-      "indian",
-      "ingrained",
-      "nadir",
-      "nag",
-      "near",
-      "niagara",
-      "rad",
-      "radar",
-      "rag",
-      "rage",
-      "raid",
-      "rain",
-      "ran",
-      "rand",
-      "range",
-      "ranger",
-      "ranging",
+      "ha",
+      "hart",
+      "hat",
+      "hate",
+      "haw",
+      "hear",
+      "heart",
+      "heat",
+      "heater",
+      "heath",
+      "heather",
+      "rah",
       "rare",
-      "read",
-      "reader",
-      "reading",
+      "rat",
+      "rate",
+      "rather",
+      "raw",
       "rear",
-      "regard",
-      "regarded",
-      "regarding",
-      "reggae",
-      "renegade",
-      "rna"
+      "retreat",
+      "tar",
+      "tat",
+      "tea",
+      "tear",
+      "that",
+      "theater",
+      "theatre",
+      "theta",
+      "threat",
+      "thwart",
+      "treat",
+      "war",
+      "ware",
+      "water",
+      "watt",
+      "wear",
+      "weather",
+      "what",
+      "wheat"
     ]
   }
 }

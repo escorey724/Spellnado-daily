@@ -1,0 +1,226 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-10",
+  "puzzleIndex": 10,
+  "puzzle": {
+    "letters": "aehrtw",
+    "required": "a",
+    "wordCount": 52,
+    "spangrams": [
+      "weather"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "heart": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the locus of feelings and intuitions",
+            "example": "in your _____ you know it is true"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an inclination or tendency of a certain kind",
+            "example": "I had a change of _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a firm rather dry variety meat (usually beef or veal)",
+            "example": "a five-pound beef _____ will serve six"
+          }
+        ]
+      },
+      "wheat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a variable yellow tint",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "grains of common wheat",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "annual or biennial grass having erect flower spikes and light brown grains",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "threat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "something that is a source of danger",
+            "example": "earthquakes are a constant _____ in Japan"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a warning that something unpleasant is imminent",
+            "example": "they were under _____ of arrest"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person who inspires fear or dread",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "wear": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "impairment resulting from long use",
+            "example": "the tires showed uneven _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of having on your person as a covering or adornment",
+            "example": "They bought it for everyday _____."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be dressed in",
+            "example": "They were _____ yellow that day."
+          }
+        ]
+      },
+      "theta": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the 8th letter of the Greek alphabet",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "heat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "utility to warm a building",
+            "example": "the _____ system wasn't working"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "provide with heat",
+            "example": "_____ the house"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "make hot or hotter",
+            "example": "the sun _____ the oceans"
+          }
+        ]
+      },
+      "hart": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a male deer, especially an adult male red deer",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "hear": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "receive a communication from someone",
+            "example": "We heard nothing from our son for five years"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "examine or hear evidence or a case by judicial process",
+            "example": "The jury had heard all the evidence."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "listen and pay attention",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "ah",
+      "are",
+      "area",
+      "art",
+      "at",
+      "ata",
+      "ate",
+      "aware",
+      "awe",
+      "ear",
+      "earth",
+      "eat",
+      "era",
+      "ha",
+      "hart",
+      "hat",
+      "hate",
+      "haw",
+      "hear",
+      "heart",
+      "heat",
+      "heater",
+      "heath",
+      "heather",
+      "rah",
+      "rare",
+      "rat",
+      "rate",
+      "rather",
+      "raw",
+      "rear",
+      "retreat",
+      "tar",
+      "tat",
+      "tea",
+      "tear",
+      "that",
+      "theater",
+      "theatre",
+      "theta",
+      "threat",
+      "thwart",
+      "treat",
+      "war",
+      "ware",
+      "water",
+      "watt",
+      "wear",
+      "weather",
+      "what",
+      "wheat"
+    ]
+  }
+}
