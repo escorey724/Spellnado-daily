@@ -1,0 +1,212 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-11",
+  "puzzleIndex": 11,
+  "puzzle": {
+    "letters": "abeirtz",
+    "required": "a",
+    "wordCount": 45,
+    "spangrams": [
+      "bizrate"
+    ],
+    "perfectSpangrams": [
+      "bizrate"
+    ],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "area": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a subject of study",
+            "example": "The doctor's _____ of expertise was in cardiovascular health."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the extent of a 2-dimensional surface enclosed within a boundary",
+            "example": "the _____ of a rectangle"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a part of a structure having some specific characteristic or function",
+            "example": "the spacious cooking _____ provided plenty of room for servants"
+          }
+        ]
+      },
+      "berate": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to censure severely or angrily",
+            "example": "You had berated the child in the past."
+          }
+        ]
+      },
+      "beat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a stroke or blow",
+            "example": "the signal was two _____ on the steam pipe"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the sound of stroke or blow",
+            "example": "I heard the _____ of a drum."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a regular rate of repetition",
+            "example": "the cox raised the _____"
+          }
+        ]
+      },
+      "treat": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "provide treatment for",
+            "example": "The doctor _____ my broken leg"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "provide with a gift or entertainment",
+            "example": "Grandmother always _____ us to the circus"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "regard or consider in a specific way",
+            "example": "I _____ their advances as a joke."
+          }
+        ]
+      },
+      "rate": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a magnitude or frequency relative to a time unit",
+            "example": "they traveled at a _____ of 55 miles per hour"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "amount of a charge or payment relative to some basis",
+            "example": "a 10-minute phone call at that _____ would cost $5"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a quantity or amount or measure considered as a proportion of another quantity or amount or measure",
+            "example": "the literacy _____"
+          }
+        ]
+      },
+      "beta": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "second in order of importance",
+            "example": "The candidate, considered a _____, was perceived to be unable to lead the party to victory."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "preliminary or testing stage of a software or hardware product",
+            "example": "a _____ version"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the 2nd letter of the Greek alphabet",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "arab": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "raze": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "tear down so as to make flat with the ground",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "abate",
+      "air",
+      "arab",
+      "arabia",
+      "are",
+      "area",
+      "art",
+      "at",
+      "ata",
+      "ate",
+      "ati",
+      "babe",
+      "bar",
+      "barbie",
+      "bare",
+      "barrier",
+      "bat",
+      "bear",
+      "beat",
+      "berate",
+      "beta",
+      "bizarre",
+      "bizrate",
+      "bra",
+      "ear",
+      "eat",
+      "era",
+      "irate",
+      "rabbit",
+      "rare",
+      "rat",
+      "rate",
+      "raze",
+      "rear",
+      "rebate",
+      "reiterate",
+      "retreat",
+      "tab",
+      "tar",
+      "tat",
+      "tba",
+      "tea",
+      "tear",
+      "treat"
+    ]
+  }
+}

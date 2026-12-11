@@ -1,16 +1,18 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-10",
-  "puzzleIndex": 10,
+  "date": "2026-12-11",
+  "puzzleIndex": 11,
   "puzzle": {
-    "letters": "aehrtw",
+    "letters": "abeirtz",
     "required": "a",
-    "wordCount": 52,
+    "wordCount": 45,
     "spangrams": [
-      "weather"
+      "bizrate"
     ],
-    "perfectSpangrams": [],
+    "perfectSpangrams": [
+      "bizrate"
+    ],
     "hints": {
       "a": {
         "senses": [
@@ -35,134 +37,125 @@
           }
         ]
       },
-      "heart": {
+      "area": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "the locus of feelings and intuitions",
-            "example": "in your _____ you know it is true"
+            "definition": "a subject of study",
+            "example": "The doctor's _____ of expertise was in cardiovascular health."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "an inclination or tendency of a certain kind",
-            "example": "I had a change of _____."
+            "definition": "the extent of a 2-dimensional surface enclosed within a boundary",
+            "example": "the _____ of a rectangle"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a firm rather dry variety meat (usually beef or veal)",
-            "example": "a five-pound beef _____ will serve six"
+            "definition": "a part of a structure having some specific characteristic or function",
+            "example": "the spacious cooking _____ provided plenty of room for servants"
           }
         ]
       },
-      "wheat": {
+      "berate": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a variable yellow tint",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "grains of common wheat",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "annual or biennial grass having erect flower spikes and light brown grains",
-            "example": "The _____ was easy to notice."
+            "partOfSpeech": "verb",
+            "definition": "to censure severely or angrily",
+            "example": "You had berated the child in the past."
           }
         ]
       },
-      "threat": {
+      "beat": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "something that is a source of danger",
-            "example": "earthquakes are a constant _____ in Japan"
+            "definition": "a stroke or blow",
+            "example": "the signal was two _____ on the steam pipe"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a warning that something unpleasant is imminent",
-            "example": "they were under _____ of arrest"
+            "definition": "the sound of stroke or blow",
+            "example": "I heard the _____ of a drum."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a person who inspires fear or dread",
-            "example": "The _____ was easy to notice."
+            "definition": "a regular rate of repetition",
+            "example": "the cox raised the _____"
           }
         ]
       },
-      "wear": {
+      "treat": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "impairment resulting from long use",
-            "example": "the tires showed uneven _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the act of having on your person as a covering or adornment",
-            "example": "They bought it for everyday _____."
+            "partOfSpeech": "verb",
+            "definition": "provide treatment for",
+            "example": "The doctor _____ my broken leg"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "be dressed in",
-            "example": "They were _____ yellow that day."
-          }
-        ]
-      },
-      "theta": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "the 8th letter of the Greek alphabet",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "heat": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "utility to warm a building",
-            "example": "the _____ system wasn't working"
+            "definition": "provide with a gift or entertainment",
+            "example": "Grandmother always _____ us to the circus"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "provide with heat",
-            "example": "_____ the house"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "make hot or hotter",
-            "example": "the sun _____ the oceans"
+            "definition": "regard or consider in a specific way",
+            "example": "I _____ their advances as a joke."
           }
         ]
       },
-      "hart": {
+      "rate": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a male deer, especially an adult male red deer",
+            "definition": "a magnitude or frequency relative to a time unit",
+            "example": "they traveled at a _____ of 55 miles per hour"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "amount of a charge or payment relative to some basis",
+            "example": "a 10-minute phone call at that _____ would cost $5"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a quantity or amount or measure considered as a proportion of another quantity or amount or measure",
+            "example": "the literacy _____"
+          }
+        ]
+      },
+      "beta": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "second in order of importance",
+            "example": "The candidate, considered a _____, was perceived to be unable to lead the party to victory."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "preliminary or testing stage of a software or hardware product",
+            "example": "a _____ version"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the 2nd letter of the Greek alphabet",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "hear": {
+      "arab": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "raze": {
         "senses": [
           {
             "partOfSpeech": "verb",
-            "definition": "receive a communication from someone",
-            "example": "We heard nothing from our son for five years"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "examine or hear evidence or a case by judicial process",
-            "example": "The jury had heard all the evidence."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "listen and pay attention",
+            "definition": "tear down so as to make flat with the ground",
             "example": "They will _____ after lunch."
           }
         ]
@@ -170,57 +163,50 @@
     },
     "answers": [
       "a",
-      "ah",
+      "abate",
+      "air",
+      "arab",
+      "arabia",
       "are",
       "area",
       "art",
       "at",
       "ata",
       "ate",
-      "aware",
-      "awe",
+      "ati",
+      "babe",
+      "bar",
+      "barbie",
+      "bare",
+      "barrier",
+      "bat",
+      "bear",
+      "beat",
+      "berate",
+      "beta",
+      "bizarre",
+      "bizrate",
+      "bra",
       "ear",
-      "earth",
       "eat",
       "era",
-      "ha",
-      "hart",
-      "hat",
-      "hate",
-      "haw",
-      "hear",
-      "heart",
-      "heat",
-      "heater",
-      "heath",
-      "heather",
-      "rah",
+      "irate",
+      "rabbit",
       "rare",
       "rat",
       "rate",
-      "rather",
-      "raw",
+      "raze",
       "rear",
+      "rebate",
+      "reiterate",
       "retreat",
+      "tab",
       "tar",
       "tat",
+      "tba",
       "tea",
       "tear",
-      "that",
-      "theater",
-      "theatre",
-      "theta",
-      "threat",
-      "thwart",
-      "treat",
-      "war",
-      "ware",
-      "water",
-      "watt",
-      "wear",
-      "weather",
-      "what",
-      "wheat"
+      "treat"
     ]
   }
 }
