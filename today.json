@@ -1,18 +1,16 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-11",
-  "puzzleIndex": 11,
+  "date": "2026-12-12",
+  "puzzleIndex": 12,
   "puzzle": {
-    "letters": "abeirtz",
+    "letters": "aeilps",
     "required": "a",
-    "wordCount": 45,
+    "wordCount": 42,
     "spangrams": [
-      "bizrate"
+      "applies"
     ],
-    "perfectSpangrams": [
-      "bizrate"
-    ],
+    "perfectSpangrams": [],
     "hints": {
       "a": {
         "senses": [
@@ -28,120 +26,21 @@
           }
         ]
       },
-      "at": {
-        "senses": [
-          {
-            "partOfSpeech": "preposition",
-            "definition": "In a place or a time.",
-            "example": "Meet me _____ the park."
-          }
-        ]
-      },
-      "area": {
+      "apple": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a subject of study",
-            "example": "The doctor's _____ of expertise was in cardiovascular health."
+            "definition": "fruit with red, yellow, or green skin with a sweet or tart crispy white flesh",
+            "example": "We used to spend the summers eating delicious _____."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "the extent of a 2-dimensional surface enclosed within a boundary",
-            "example": "the _____ of a rectangle"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a part of a structure having some specific characteristic or function",
-            "example": "the spacious cooking _____ provided plenty of room for servants"
+            "definition": "native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits",
+            "example": "My grandparents had an _____ tree in their backyard."
           }
         ]
       },
-      "berate": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "to censure severely or angrily",
-            "example": "You had berated the child in the past."
-          }
-        ]
-      },
-      "beat": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a stroke or blow",
-            "example": "the signal was two _____ on the steam pipe"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the sound of stroke or blow",
-            "example": "I heard the _____ of a drum."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a regular rate of repetition",
-            "example": "the cox raised the _____"
-          }
-        ]
-      },
-      "treat": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "provide treatment for",
-            "example": "The doctor _____ my broken leg"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "provide with a gift or entertainment",
-            "example": "Grandmother always _____ us to the circus"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "regard or consider in a specific way",
-            "example": "I _____ their advances as a joke."
-          }
-        ]
-      },
-      "rate": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a magnitude or frequency relative to a time unit",
-            "example": "they traveled at a _____ of 55 miles per hour"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "amount of a charge or payment relative to some basis",
-            "example": "a 10-minute phone call at that _____ would cost $5"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a quantity or amount or measure considered as a proportion of another quantity or amount or measure",
-            "example": "the literacy _____"
-          }
-        ]
-      },
-      "beta": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "second in order of importance",
-            "example": "The candidate, considered a _____, was perceived to be unable to lead the party to victory."
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "preliminary or testing stage of a software or hardware product",
-            "example": "a _____ version"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the 2nd letter of the Greek alphabet",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "arab": {
+      "spas": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -151,62 +50,178 @@
         ],
         "generic": true
       },
-      "raze": {
+      "alias": {
+        "senses": [
+          {
+            "partOfSpeech": "adverb",
+            "definition": "as known or named at another time or place",
+            "example": "Mr. Smith, _____ Mr. Lafayette"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a name that has been assumed temporarily",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "sale": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the general activity of selling",
+            "example": "they tried to boost _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a particular instance of selling",
+            "example": "I has just made my first _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an occasion (usually brief) for buying at specially reduced prices",
+            "example": "they held a _____ to reduce their inventory"
+          }
+        ]
+      },
+      "pall": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a sudden numbing dread",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "cover with a pall",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "cause to become flat",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "assess": {
         "senses": [
           {
             "partOfSpeech": "verb",
-            "definition": "tear down so as to make flat with the ground",
-            "example": "They will _____ after lunch."
+            "definition": "to estimate the value of property for taxation",
+            "example": "Our house hasn't been _____ in years."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to charge a person or a property with a payment, such as a tax or a fine",
+            "example": "The county _____ us for a year's taxes."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to evaluate or estimate the nature, quality, ability, extent, or significance of",
+            "example": "They _____ the situation carefully before responding."
+          }
+        ]
+      },
+      "assail": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to attack in speech or writing",
+            "example": "I wrote a newspaper column _____ the mayoral candidate."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to launch an attack or assault on",
+            "example": "The peasants _____ the castle with rocks."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to attack someone physically or emotionally",
+            "example": "The victims were _____ for months at a time."
+          }
+        ]
+      },
+      "pass": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a difficult juncture",
+            "example": "a pretty _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a complimentary ticket",
+            "example": "The conference admission included a _____ for any Disney theme park."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any authorization to pass or go somewhere",
+            "example": "the _____ to visit had a strict time limit"
+          }
+        ]
+      },
+      "lease": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "property that is leased or rented out or let",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the period of time during which a contract conveying property to a person is in effect",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a contract granting use or occupation of property during a specified time for a specified payment",
+            "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
       "a",
-      "abate",
-      "air",
-      "arab",
-      "arabia",
-      "are",
-      "area",
-      "art",
-      "at",
-      "ata",
-      "ate",
-      "ati",
-      "babe",
-      "bar",
-      "barbie",
-      "bare",
-      "barrier",
-      "bat",
-      "bear",
-      "beat",
-      "berate",
-      "beta",
-      "bizarre",
-      "bizrate",
-      "bra",
-      "ear",
-      "eat",
-      "era",
-      "irate",
-      "rabbit",
-      "rare",
-      "rat",
-      "rate",
-      "raze",
-      "rear",
-      "rebate",
-      "reiterate",
-      "retreat",
-      "tab",
-      "tar",
-      "tat",
-      "tba",
-      "tea",
-      "tear",
-      "treat"
+      "ail",
+      "ale",
+      "alias",
+      "all",
+      "ape",
+      "appeal",
+      "appeals",
+      "appease",
+      "apple",
+      "applies",
+      "as",
+      "asp",
+      "assail",
+      "assess",
+      "ease",
+      "epa",
+      "lap",
+      "las",
+      "lea",
+      "lease",
+      "pa",
+      "pal",
+      "pale",
+      "pall",
+      "pap",
+      "pas",
+      "pass",
+      "passes",
+      "pea",
+      "peas",
+      "please",
+      "sail",
+      "sale",
+      "sales",
+      "sap",
+      "sas",
+      "sea",
+      "seal",
+      "seas",
+      "spa",
+      "spas"
     ]
   }
 }

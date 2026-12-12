@@ -1,0 +1,227 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-12",
+  "puzzleIndex": 12,
+  "puzzle": {
+    "letters": "aeilps",
+    "required": "a",
+    "wordCount": 42,
+    "spangrams": [
+      "applies"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "apple": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "fruit with red, yellow, or green skin with a sweet or tart crispy white flesh",
+            "example": "We used to spend the summers eating delicious _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits",
+            "example": "My grandparents had an _____ tree in their backyard."
+          }
+        ]
+      },
+      "spas": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "alias": {
+        "senses": [
+          {
+            "partOfSpeech": "adverb",
+            "definition": "as known or named at another time or place",
+            "example": "Mr. Smith, _____ Mr. Lafayette"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a name that has been assumed temporarily",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "sale": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the general activity of selling",
+            "example": "they tried to boost _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a particular instance of selling",
+            "example": "I has just made my first _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an occasion (usually brief) for buying at specially reduced prices",
+            "example": "they held a _____ to reduce their inventory"
+          }
+        ]
+      },
+      "pall": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a sudden numbing dread",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "cover with a pall",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "cause to become flat",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "assess": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to estimate the value of property for taxation",
+            "example": "Our house hasn't been _____ in years."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to charge a person or a property with a payment, such as a tax or a fine",
+            "example": "The county _____ us for a year's taxes."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to evaluate or estimate the nature, quality, ability, extent, or significance of",
+            "example": "They _____ the situation carefully before responding."
+          }
+        ]
+      },
+      "assail": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to attack in speech or writing",
+            "example": "I wrote a newspaper column _____ the mayoral candidate."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to launch an attack or assault on",
+            "example": "The peasants _____ the castle with rocks."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to attack someone physically or emotionally",
+            "example": "The victims were _____ for months at a time."
+          }
+        ]
+      },
+      "pass": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a difficult juncture",
+            "example": "a pretty _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a complimentary ticket",
+            "example": "The conference admission included a _____ for any Disney theme park."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any authorization to pass or go somewhere",
+            "example": "the _____ to visit had a strict time limit"
+          }
+        ]
+      },
+      "lease": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "property that is leased or rented out or let",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the period of time during which a contract conveying property to a person is in effect",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a contract granting use or occupation of property during a specified time for a specified payment",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "ail",
+      "ale",
+      "alias",
+      "all",
+      "ape",
+      "appeal",
+      "appeals",
+      "appease",
+      "apple",
+      "applies",
+      "as",
+      "asp",
+      "assail",
+      "assess",
+      "ease",
+      "epa",
+      "lap",
+      "las",
+      "lea",
+      "lease",
+      "pa",
+      "pal",
+      "pale",
+      "pall",
+      "pap",
+      "pas",
+      "pass",
+      "passes",
+      "pea",
+      "peas",
+      "please",
+      "sail",
+      "sale",
+      "sales",
+      "sap",
+      "sas",
+      "sea",
+      "seal",
+      "seas",
+      "spa",
+      "spas"
+    ]
+  }
+}
