@@ -1,227 +1,240 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-12",
-  "puzzleIndex": 12,
+  "date": "2026-12-13",
+  "puzzleIndex": 13,
   "puzzle": {
-    "letters": "aeilps",
-    "required": "a",
-    "wordCount": 42,
+    "letters": "odemnr",
+    "required": "o",
+    "wordCount": 53,
     "spangrams": [
-      "applies"
+      "modern"
     ],
-    "perfectSpangrams": [],
+    "perfectSpangrams": [
+      "modern"
+    ],
     "hints": {
-      "a": {
+      "moon": {
         "senses": [
           {
-            "partOfSpeech": "article",
-            "definition": "One single thing, not a specific one.",
-            "example": "I saw _____ bird on the fence."
+            "partOfSpeech": "noun",
+            "definition": "any object resembling a moon",
+            "example": "I made a _____ lamp that I used as a night light."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "The first letter of the alphabet.",
-            "example": "The word apple starts with _____."
-          }
-        ]
-      },
-      "apple": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "fruit with red, yellow, or green skin with a sweet or tart crispy white flesh",
-            "example": "We used to spend the summers eating delicious _____."
+            "definition": "any natural satellite of a planet",
+            "example": "Jupiter has sixteen _____"
           },
           {
-            "partOfSpeech": "noun",
-            "definition": "native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits",
-            "example": "My grandparents had an _____ tree in their backyard."
+            "partOfSpeech": "verb",
+            "definition": "expose one's buttocks to",
+            "example": "_____ the audience"
           }
         ]
       },
-      "spas": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "alias": {
+      "more": {
         "senses": [
           {
             "partOfSpeech": "adverb",
-            "definition": "as known or named at another time or place",
-            "example": "Mr. Smith, _____ Mr. Lafayette"
+            "definition": "used to form the comparative of some adjectives and adverbs",
+            "example": "_____ interesting"
           },
           {
+            "partOfSpeech": "adverb",
+            "definition": "comparative of much",
+            "example": "She did it _____."
+          }
+        ]
+      },
+      "neon": {
+        "senses": [
+          {
             "partOfSpeech": "noun",
-            "definition": "a name that has been assumed temporarily",
+            "definition": "a colorless odorless gaseous element that give a red glow in a vacuum tube",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "sale": {
+      "drone": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "the general activity of selling",
-            "example": "they tried to boost _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a particular instance of selling",
-            "example": "I has just made my first _____."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "an occasion (usually brief) for buying at specially reduced prices",
-            "example": "they held a _____ to reduce their inventory"
-          }
-        ]
-      },
-      "pall": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a sudden numbing dread",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "cover with a pall",
-            "example": "They will _____ after lunch."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "cause to become flat",
-            "example": "They will _____ after lunch."
-          }
-        ]
-      },
-      "assess": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "to estimate the value of property for taxation",
-            "example": "Our house hasn't been _____ in years."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to charge a person or a property with a payment, such as a tax or a fine",
-            "example": "The county _____ us for a year's taxes."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to evaluate or estimate the nature, quality, ability, extent, or significance of",
-            "example": "They _____ the situation carefully before responding."
-          }
-        ]
-      },
-      "assail": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "to attack in speech or writing",
-            "example": "I wrote a newspaper column _____ the mayoral candidate."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to launch an attack or assault on",
-            "example": "The peasants _____ the castle with rocks."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "to attack someone physically or emotionally",
-            "example": "The victims were _____ for months at a time."
-          }
-        ]
-      },
-      "pass": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a difficult juncture",
-            "example": "a pretty _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a complimentary ticket",
-            "example": "The conference admission included a _____ for any Disney theme park."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "any authorization to pass or go somewhere",
-            "example": "the _____ to visit had a strict time limit"
-          }
-        ]
-      },
-      "lease": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "property that is leased or rented out or let",
+            "definition": "an unchanging intonation",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "the period of time during which a contract conveying property to a person is in effect",
+            "definition": "someone who takes more time than necessary",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a contract granting use or occupation of property during a specified time for a specified payment",
+            "definition": "an aircraft without a pilot that is operated by remote control",
             "example": "The _____ was easy to notice."
           }
         ]
+      },
+      "door": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a room that is entered via a door",
+            "example": "My office is the third _____ down the hall on the left."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "anything providing a means of access (or escape)",
+            "example": "we closed the _____ to Haitian immigrants"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a structure where people live or work, usually ordered along a street or road",
+            "example": "We often go to lunch with the workers from the office next _____."
+          }
+        ]
+      },
+      "node": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "any thickened enlargement",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the source of lymph and lymphocytes",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a connecting point at which several lines come together",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "order": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a body of rules followed by an assembly",
+            "example": "The chairman strictly enforced the _____ for the committee."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a degree in a continuum of size or quantity",
+            "example": "it was on the _____ of a mile"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a condition of regular or proper arrangement",
+            "example": "I put my desk in _____."
+          }
+        ]
+      },
+      "dome": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a hemispherical roof",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a stadium that has a roof",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "informal terms for a human head",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "error": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "part of a statement that is not correct",
+            "example": "the book was full of _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "inadvertent incorrectness",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "departure from what is ethically acceptable",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "moore": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
       }
     },
     "answers": [
-      "a",
-      "ail",
-      "ale",
-      "alias",
-      "all",
-      "ape",
-      "appeal",
-      "appeals",
-      "appease",
-      "apple",
-      "applies",
-      "as",
-      "asp",
-      "assail",
-      "assess",
-      "ease",
-      "epa",
-      "lap",
-      "las",
-      "lea",
-      "lease",
-      "pa",
-      "pal",
-      "pale",
-      "pall",
-      "pap",
-      "pas",
-      "pass",
-      "passes",
-      "pea",
-      "peas",
-      "please",
-      "sail",
-      "sale",
-      "sales",
-      "sap",
-      "sas",
-      "sea",
-      "seal",
-      "seas",
-      "spa",
-      "spas"
+      "demo",
+      "do",
+      "dod",
+      "doe",
+      "dom",
+      "dome",
+      "don",
+      "done",
+      "donor",
+      "doom",
+      "door",
+      "drone",
+      "eon",
+      "error",
+      "memo",
+      "mod",
+      "mode",
+      "modem",
+      "modern",
+      "mom",
+      "mon",
+      "mono",
+      "moo",
+      "mood",
+      "moon",
+      "moore",
+      "more",
+      "neo",
+      "neon",
+      "no",
+      "nod",
+      "node",
+      "non",
+      "none",
+      "noon",
+      "nor",
+      "norm",
+      "odd",
+      "ode",
+      "oem",
+      "on",
+      "one",
+      "ooo",
+      "or",
+      "order",
+      "ordered",
+      "ore",
+      "reno",
+      "rod",
+      "roe",
+      "rom",
+      "rome",
+      "room"
     ]
   }
 }

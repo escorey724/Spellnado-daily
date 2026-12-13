@@ -1,0 +1,240 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-13",
+  "puzzleIndex": 13,
+  "puzzle": {
+    "letters": "odemnr",
+    "required": "o",
+    "wordCount": 53,
+    "spangrams": [
+      "modern"
+    ],
+    "perfectSpangrams": [
+      "modern"
+    ],
+    "hints": {
+      "moon": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "any object resembling a moon",
+            "example": "I made a _____ lamp that I used as a night light."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any natural satellite of a planet",
+            "example": "Jupiter has sixteen _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "expose one's buttocks to",
+            "example": "_____ the audience"
+          }
+        ]
+      },
+      "more": {
+        "senses": [
+          {
+            "partOfSpeech": "adverb",
+            "definition": "used to form the comparative of some adjectives and adverbs",
+            "example": "_____ interesting"
+          },
+          {
+            "partOfSpeech": "adverb",
+            "definition": "comparative of much",
+            "example": "She did it _____."
+          }
+        ]
+      },
+      "neon": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a colorless odorless gaseous element that give a red glow in a vacuum tube",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "drone": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "an unchanging intonation",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "someone who takes more time than necessary",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an aircraft without a pilot that is operated by remote control",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "door": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a room that is entered via a door",
+            "example": "My office is the third _____ down the hall on the left."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "anything providing a means of access (or escape)",
+            "example": "we closed the _____ to Haitian immigrants"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a structure where people live or work, usually ordered along a street or road",
+            "example": "We often go to lunch with the workers from the office next _____."
+          }
+        ]
+      },
+      "node": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "any thickened enlargement",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the source of lymph and lymphocytes",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a connecting point at which several lines come together",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "order": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a body of rules followed by an assembly",
+            "example": "The chairman strictly enforced the _____ for the committee."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a degree in a continuum of size or quantity",
+            "example": "it was on the _____ of a mile"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a condition of regular or proper arrangement",
+            "example": "I put my desk in _____."
+          }
+        ]
+      },
+      "dome": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a hemispherical roof",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a stadium that has a roof",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "informal terms for a human head",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "error": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "part of a statement that is not correct",
+            "example": "the book was full of _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "inadvertent incorrectness",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "departure from what is ethically acceptable",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "moore": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      }
+    },
+    "answers": [
+      "demo",
+      "do",
+      "dod",
+      "doe",
+      "dom",
+      "dome",
+      "don",
+      "done",
+      "donor",
+      "doom",
+      "door",
+      "drone",
+      "eon",
+      "error",
+      "memo",
+      "mod",
+      "mode",
+      "modem",
+      "modern",
+      "mom",
+      "mon",
+      "mono",
+      "moo",
+      "mood",
+      "moon",
+      "moore",
+      "more",
+      "neo",
+      "neon",
+      "no",
+      "nod",
+      "node",
+      "non",
+      "none",
+      "noon",
+      "nor",
+      "norm",
+      "odd",
+      "ode",
+      "oem",
+      "on",
+      "one",
+      "ooo",
+      "or",
+      "order",
+      "ordered",
+      "ore",
+      "reno",
+      "rod",
+      "roe",
+      "rom",
+      "rome",
+      "room"
+    ]
+  }
+}
