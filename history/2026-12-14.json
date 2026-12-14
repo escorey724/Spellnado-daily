@@ -1,0 +1,237 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-14",
+  "puzzleIndex": 14,
+  "puzzle": {
+    "letters": "abceilp",
+    "required": "a",
+    "wordCount": 43,
+    "spangrams": [
+      "applicable"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "babe": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "sometimes used as a term of address for attractive young people",
+            "example": "Hey _____, take a walk on the wild side."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a very young child (birth to 1 year) who has not yet begun to walk or talk",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "liable": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "held legally responsible",
+            "example": "men between the ages of 18 and 35 were _____ for military service"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "subject to legal action",
+            "example": "It was a _____ day."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "at risk of or subject to experiencing something usually unpleasant",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "able": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "having a strong healthy body",
+            "example": "an _____ seaman"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "have the skills and qualifications to do things well",
+            "example": "_____ teachers"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "having inherent physical or mental ability or capacity",
+            "example": "_____ to learn"
+          }
+        ]
+      },
+      "label": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a brief description given for purposes of identification",
+            "example": "the _____ Modern is applied to many different kinds of architecture"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "trade name of a company that produces musical recordings",
+            "example": "the artists and repertoire department of a recording _____ is responsible for finding new talent"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "assign a label to",
+            "example": "designate with a _____"
+          }
+        ]
+      },
+      "place": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a general vicinity",
+            "example": "They come from a _____ near Chicago."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a particular situation",
+            "example": "If you were in my _____ what would you do?"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an abstract mental location",
+            "example": "I have a special _____ in my thoughts for you."
+          }
+        ]
+      },
+      "apple": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "fruit with red, yellow, or green skin with a sweet or tart crispy white flesh",
+            "example": "We used to spend the summers eating delicious _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits",
+            "example": "My grandparents had an _____ tree in their backyard."
+          }
+        ]
+      },
+      "pale": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "not full or rich",
+            "example": "high, _____, pure and lovely song"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "lacking in vitality or interest or effectiveness",
+            "example": "a _____ rendition of the aria"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a wooden strip forming part of a fence",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "capable": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "possibly accepting or permitting",
+            "example": "a passage _____ of misinterpretation"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "having the requisite qualities for",
+            "example": "It was a _____ day."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "have the skills and qualifications to do things well",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "appeal": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "request for a sum of money",
+            "example": "an _____ to raise money for starving children"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "attractiveness that interests or pleases or stimulates",
+            "example": "Your smile was part of your _____ to them."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to be attractive to",
+            "example": "The idea of a vacation _____ to me."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "able",
+      "acc",
+      "ace",
+      "ail",
+      "ale",
+      "all",
+      "ape",
+      "appeal",
+      "apple",
+      "applicable",
+      "babe",
+      "bali",
+      "ball",
+      "biblical",
+      "cab",
+      "cable",
+      "call",
+      "cap",
+      "capable",
+      "cape",
+      "epa",
+      "lab",
+      "label",
+      "labile",
+      "lac",
+      "lace",
+      "lap",
+      "lea",
+      "liable",
+      "pa",
+      "pac",
+      "pace",
+      "pal",
+      "palace",
+      "pale",
+      "pall",
+      "palpable",
+      "pap",
+      "pea",
+      "peace",
+      "place",
+      "pliable"
+    ]
+  }
+}
