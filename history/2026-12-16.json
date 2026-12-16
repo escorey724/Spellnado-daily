@@ -1,0 +1,220 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-16",
+  "puzzleIndex": 16,
+  "puzzle": {
+    "letters": "aelmnt",
+    "required": "a",
+    "wordCount": 47,
+    "spangrams": [
+      "lament",
+      "mental"
+    ],
+    "perfectSpangrams": [
+      "lament",
+      "mental"
+    ],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "am": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "A form of the verb 'be' used with I.",
+            "example": "I _____ ready for school."
+          }
+        ]
+      },
+      "an": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "A word like 'a', used before a vowel sound.",
+            "example": "She ate _____ apple."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "mean": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "denote or connote",
+            "example": "`maison' _____ `house' in French"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "have in mind as a purpose",
+            "example": "I _____ no harm"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "have as a logical consequence",
+            "example": "The water shortage _____ that we have to stop taking long showers"
+          }
+        ]
+      },
+      "tall": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "lofty in style",
+            "example": "They engaged in so much _____ talk."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a garment size for a tall person",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "impressively difficult",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "matt": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the property of having little or no contrast",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "not reflecting light",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "mate": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "one of a pair",
+            "example": "They lost the _____ to their shoe."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a fellow member of a team",
+            "example": "It was my first start against my former teammates."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "place an opponent's king under an attack from which it cannot escape and thus ending the game",
+            "example": "The grandmaster checkmated their opponent after only a few moves."
+          }
+        ]
+      },
+      "tenant": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "someone who pays rent to use land or a building or a car that is owned by someone else",
+            "example": "the landlord can evict a _____ who doesn't pay the rent"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any occupant who dwells in a place",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a holder of buildings or lands by any kind of title (as ownership or lease)",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "meal": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "coarsely ground foodstuff",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the food served and eaten at one time",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any of the occasions for eating food that occur by custom or habit at more or less fixed times",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "ale",
+      "all",
+      "alt",
+      "am",
+      "an",
+      "ant",
+      "antenna",
+      "at",
+      "ata",
+      "ate",
+      "atlanta",
+      "atm",
+      "eat",
+      "emanate",
+      "lam",
+      "lament",
+      "lan",
+      "lane",
+      "lat",
+      "late",
+      "latent",
+      "lea",
+      "lean",
+      "ma",
+      "male",
+      "mall",
+      "man",
+      "mat",
+      "mate",
+      "matt",
+      "meal",
+      "mean",
+      "meant",
+      "meat",
+      "mental",
+      "metal",
+      "nam",
+      "name",
+      "tale",
+      "talent",
+      "tall",
+      "tan",
+      "tat",
+      "tea",
+      "team",
+      "tenant"
+    ]
+  }
+}
