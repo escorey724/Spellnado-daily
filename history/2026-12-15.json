@@ -1,0 +1,255 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-15",
+  "puzzleIndex": 15,
+  "puzzle": {
+    "letters": "tacefgin",
+    "required": "t",
+    "wordCount": 80,
+    "spangrams": [
+      "affecting"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "titten": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "incite": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "provoke or stir up",
+            "example": "_____ a riot"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "urge on",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "give an incentive for action",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "entice": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "provoke someone to do something through (often false or exaggerated) promises or persuasion",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "fact": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a concept whose truth can be proved",
+            "example": "scientific hypotheses are not _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an event known to have happened or something known to have existed",
+            "example": "your fears have no basis in _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a piece of information about circumstances that exist or events that have occurred",
+            "example": "first you must collect all the _____ of the case"
+          }
+        ]
+      },
+      "fifteen": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the cardinal number that is the sum of fourteen and one",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "being one more than fourteen",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "gift": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "give as a present",
+            "example": "make a _____ of"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of giving",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "natural abilities or qualities",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "effect": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a symptom caused by an illness or a drug",
+            "example": "the _____ of sleep loss"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an impression, especially one that is artificial or contrived",
+            "example": "They just did it for _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a phenomenon that follows and is caused by some previous phenomenon",
+            "example": "the magnetic _____ was greater when the rod was lengthwise"
+          }
+        ]
+      },
+      "tenant": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "someone who pays rent to use land or a building or a car that is owned by someone else",
+            "example": "the landlord can evict a _____ who doesn't pay the rent"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any occupant who dwells in a place",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a holder of buildings or lands by any kind of title (as ownership or lease)",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "taint": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the state of being contaminated",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "place under suspicion or cast doubt upon",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "contaminate with a disease or microorganism",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "accent",
+      "act",
+      "acting",
+      "affect",
+      "affecting",
+      "aft",
+      "agent",
+      "agitate",
+      "ancient",
+      "ant",
+      "antenna",
+      "anti",
+      "at",
+      "ata",
+      "ate",
+      "ati",
+      "cant",
+      "cat",
+      "cent",
+      "cet",
+      "cincinnati",
+      "cite",
+      "cnet",
+      "eat",
+      "eating",
+      "effect",
+      "efficient",
+      "enact",
+      "ent",
+      "entice",
+      "etc",
+      "fact",
+      "fanatic",
+      "fat",
+      "fate",
+      "feat",
+      "feet",
+      "fifteen",
+      "finite",
+      "fit",
+      "fitting",
+      "gate",
+      "genetic",
+      "get",
+      "getting",
+      "giant",
+      "gift",
+      "git",
+      "ict",
+      "incite",
+      "infant",
+      "infinite",
+      "initiate",
+      "innate",
+      "int",
+      "intent",
+      "it",
+      "negate",
+      "net",
+      "nit",
+      "tacit",
+      "tag",
+      "taint",
+      "tan",
+      "tat",
+      "tea",
+      "tee",
+      "teen",
+      "teenage",
+      "ten",
+      "tenant",
+      "tenet",
+      "tent",
+      "tft",
+      "tic",
+      "tie",
+      "tin",
+      "tinge",
+      "titanic",
+      "titten"
+    ]
+  }
+}

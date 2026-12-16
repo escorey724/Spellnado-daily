@@ -1,237 +1,255 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-14",
-  "puzzleIndex": 14,
+  "date": "2026-12-15",
+  "puzzleIndex": 15,
   "puzzle": {
-    "letters": "abceilp",
-    "required": "a",
-    "wordCount": 43,
+    "letters": "tacefgin",
+    "required": "t",
+    "wordCount": 80,
     "spangrams": [
-      "applicable"
+      "affecting"
     ],
     "perfectSpangrams": [],
     "hints": {
-      "a": {
+      "at": {
         "senses": [
           {
-            "partOfSpeech": "article",
-            "definition": "One single thing, not a specific one.",
-            "example": "I saw _____ bird on the fence."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "The first letter of the alphabet.",
-            "example": "The word apple starts with _____."
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
           }
         ]
       },
-      "babe": {
+      "titten": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "incite": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "provoke or stir up",
+            "example": "_____ a riot"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "urge on",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "give an incentive for action",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "entice": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "provoke someone to do something through (often false or exaggerated) promises or persuasion",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "fact": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "sometimes used as a term of address for attractive young people",
-            "example": "Hey _____, take a walk on the wild side."
+            "definition": "a concept whose truth can be proved",
+            "example": "scientific hypotheses are not _____"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a very young child (birth to 1 year) who has not yet begun to walk or talk",
+            "definition": "an event known to have happened or something known to have existed",
+            "example": "your fears have no basis in _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a piece of information about circumstances that exist or events that have occurred",
+            "example": "first you must collect all the _____ of the case"
+          }
+        ]
+      },
+      "fifteen": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the cardinal number that is the sum of fourteen and one",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "being one more than fourteen",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "gift": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "give as a present",
+            "example": "make a _____ of"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of giving",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "natural abilities or qualities",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "liable": {
+      "effect": {
         "senses": [
           {
-            "partOfSpeech": "adjective",
-            "definition": "held legally responsible",
-            "example": "men between the ages of 18 and 35 were _____ for military service"
+            "partOfSpeech": "noun",
+            "definition": "a symptom caused by an illness or a drug",
+            "example": "the _____ of sleep loss"
           },
           {
-            "partOfSpeech": "adjective",
-            "definition": "subject to legal action",
-            "example": "It was a _____ day."
+            "partOfSpeech": "noun",
+            "definition": "an impression, especially one that is artificial or contrived",
+            "example": "They just did it for _____."
           },
           {
-            "partOfSpeech": "adjective",
-            "definition": "at risk of or subject to experiencing something usually unpleasant",
-            "example": "It was a _____ day."
+            "partOfSpeech": "noun",
+            "definition": "a phenomenon that follows and is caused by some previous phenomenon",
+            "example": "the magnetic _____ was greater when the rod was lengthwise"
           }
         ]
       },
-      "able": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "having a strong healthy body",
-            "example": "an _____ seaman"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "have the skills and qualifications to do things well",
-            "example": "_____ teachers"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "having inherent physical or mental ability or capacity",
-            "example": "_____ to learn"
-          }
-        ]
-      },
-      "label": {
+      "tenant": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a brief description given for purposes of identification",
-            "example": "the _____ Modern is applied to many different kinds of architecture"
+            "definition": "someone who pays rent to use land or a building or a car that is owned by someone else",
+            "example": "the landlord can evict a _____ who doesn't pay the rent"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "trade name of a company that produces musical recordings",
-            "example": "the artists and repertoire department of a recording _____ is responsible for finding new talent"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "assign a label to",
-            "example": "designate with a _____"
-          }
-        ]
-      },
-      "place": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a general vicinity",
-            "example": "They come from a _____ near Chicago."
+            "definition": "any occupant who dwells in a place",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a particular situation",
-            "example": "If you were in my _____ what would you do?"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "an abstract mental location",
-            "example": "I have a special _____ in my thoughts for you."
-          }
-        ]
-      },
-      "apple": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "fruit with red, yellow, or green skin with a sweet or tart crispy white flesh",
-            "example": "We used to spend the summers eating delicious _____."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits",
-            "example": "My grandparents had an _____ tree in their backyard."
-          }
-        ]
-      },
-      "pale": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "not full or rich",
-            "example": "high, _____, pure and lovely song"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "lacking in vitality or interest or effectiveness",
-            "example": "a _____ rendition of the aria"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a wooden strip forming part of a fence",
+            "definition": "a holder of buildings or lands by any kind of title (as ownership or lease)",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "capable": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "possibly accepting or permitting",
-            "example": "a passage _____ of misinterpretation"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "having the requisite qualities for",
-            "example": "It was a _____ day."
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "have the skills and qualifications to do things well",
-            "example": "It was a _____ day."
-          }
-        ]
-      },
-      "appeal": {
+      "taint": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "request for a sum of money",
-            "example": "an _____ to raise money for starving children"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "attractiveness that interests or pleases or stimulates",
-            "example": "Your smile was part of your _____ to them."
+            "definition": "the state of being contaminated",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "verb",
-            "definition": "to be attractive to",
-            "example": "The idea of a vacation _____ to me."
+            "definition": "place under suspicion or cast doubt upon",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "contaminate with a disease or microorganism",
+            "example": "They will _____ after lunch."
           }
         ]
       }
     },
     "answers": [
-      "a",
-      "able",
-      "acc",
-      "ace",
-      "ail",
-      "ale",
-      "all",
-      "ape",
-      "appeal",
-      "apple",
-      "applicable",
-      "babe",
-      "bali",
-      "ball",
-      "biblical",
-      "cab",
-      "cable",
-      "call",
-      "cap",
-      "capable",
-      "cape",
-      "epa",
-      "lab",
-      "label",
-      "labile",
-      "lac",
-      "lace",
-      "lap",
-      "lea",
-      "liable",
-      "pa",
-      "pac",
-      "pace",
-      "pal",
-      "palace",
-      "pale",
-      "pall",
-      "palpable",
-      "pap",
-      "pea",
-      "peace",
-      "place",
-      "pliable"
+      "accent",
+      "act",
+      "acting",
+      "affect",
+      "affecting",
+      "aft",
+      "agent",
+      "agitate",
+      "ancient",
+      "ant",
+      "antenna",
+      "anti",
+      "at",
+      "ata",
+      "ate",
+      "ati",
+      "cant",
+      "cat",
+      "cent",
+      "cet",
+      "cincinnati",
+      "cite",
+      "cnet",
+      "eat",
+      "eating",
+      "effect",
+      "efficient",
+      "enact",
+      "ent",
+      "entice",
+      "etc",
+      "fact",
+      "fanatic",
+      "fat",
+      "fate",
+      "feat",
+      "feet",
+      "fifteen",
+      "finite",
+      "fit",
+      "fitting",
+      "gate",
+      "genetic",
+      "get",
+      "getting",
+      "giant",
+      "gift",
+      "git",
+      "ict",
+      "incite",
+      "infant",
+      "infinite",
+      "initiate",
+      "innate",
+      "int",
+      "intent",
+      "it",
+      "negate",
+      "net",
+      "nit",
+      "tacit",
+      "tag",
+      "taint",
+      "tan",
+      "tat",
+      "tea",
+      "tee",
+      "teen",
+      "teenage",
+      "ten",
+      "tenant",
+      "tenet",
+      "tent",
+      "tft",
+      "tic",
+      "tie",
+      "tin",
+      "tinge",
+      "titanic",
+      "titten"
     ]
   }
 }
