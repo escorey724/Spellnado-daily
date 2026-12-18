@@ -1,0 +1,156 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-18",
+  "puzzleIndex": 18,
+  "puzzle": {
+    "letters": "ignprt",
+    "required": "i",
+    "wordCount": 28,
+    "spangrams": [
+      "printing"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "i": {
+        "senses": [
+          {
+            "partOfSpeech": "pronoun",
+            "definition": "The word you use when you talk about yourself.",
+            "example": "_____ like to read before bed."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The ninth letter of the alphabet.",
+            "example": "Dot the _____ in the word bird."
+          }
+        ]
+      },
+      "trip": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a light or nimble tread",
+            "example": "They heard the _____ of smaller people's feet overhead."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a journey for some purpose",
+            "example": "We took a _____ to the shopping center."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a catch mechanism that acts as a switch",
+            "example": "the pressure activates the tripper and releases the water"
+          }
+        ]
+      },
+      "grip": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "an intellectual hold or understanding",
+            "example": "a good _____ on French history"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "hold fast or firmly",
+            "example": "I gripped the steering wheel with all my strength."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of grasping",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "ping": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "hit with a pinging noise",
+            "example": "The bugs _____ the lamp shade"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "make a short high-pitched sound",
+            "example": "the bullet _____ when they struck the car"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "contact, usually in order to remind of something",
+            "example": "I'll _____ my accountant--April 15 is nearing"
+          }
+        ]
+      },
+      "ring": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a toroidal shape",
+            "example": "a _____ of ships in the harbor"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a characteristic sound",
+            "example": "it has the _____ of sincerity"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the sound of a bell ringing",
+            "example": "the distinctive _____ of the church bell"
+          }
+        ]
+      },
+      "print": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "availability in printed form",
+            "example": "we've got to get that story into _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the text appearing in a book, newspaper, or other printed publication",
+            "example": "I want to see it in _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "make into a print",
+            "example": "_____ the negative"
+          }
+        ]
+      }
+    },
+    "answers": [
+      "gig",
+      "gin",
+      "git",
+      "grip",
+      "i",
+      "iii",
+      "in",
+      "ing",
+      "inn",
+      "int",
+      "it",
+      "nip",
+      "nit",
+      "pi",
+      "pig",
+      "pin",
+      "ping",
+      "pip",
+      "pit",
+      "print",
+      "printing",
+      "rig",
+      "ring",
+      "rip",
+      "tin",
+      "tip",
+      "tri",
+      "trip"
+    ]
+  }
+}
