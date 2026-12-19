@@ -1,0 +1,220 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-19",
+  "puzzleIndex": 19,
+  "puzzle": {
+    "letters": "acfltuy",
+    "required": "a",
+    "wordCount": 29,
+    "spangrams": [
+      "faculty"
+    ],
+    "perfectSpangrams": [
+      "faculty"
+    ],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "taut": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "pulled or drawn tight",
+            "example": "_____ sails"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "subjected to great tension",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "fact": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a concept whose truth can be proved",
+            "example": "scientific hypotheses are not _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an event known to have happened or something known to have existed",
+            "example": "your fears have no basis in _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a piece of information about circumstances that exist or events that have occurred",
+            "example": "first you must collect all the _____ of the case"
+          }
+        ]
+      },
+      "call": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a request",
+            "example": "many _____ for Christmas stories"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a brief social visit",
+            "example": "senior professors' wives no longer make afternoon _____ on newcomers"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a telephone connection",
+            "example": "They reported several anonymous _____."
+          }
+        ]
+      },
+      "actual": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "existing in act or fact",
+            "example": "rocks and trees...the _____ world"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "being or existing at the present moment",
+            "example": "the ship's _____ position is 22 miles due south of Key West"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "presently existing in fact and not merely potential or possible",
+            "example": "the predicted temperature and the _____ temperature were markedly different"
+          }
+        ]
+      },
+      "flat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a level tract of land",
+            "example": "the salt _____ of Utah"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "horizontally level",
+            "example": "a _____ roof"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "commercially inactive",
+            "example": "_____ sales for the month"
+          }
+        ]
+      },
+      "fall": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a movement downward",
+            "example": "the rise and _____ of the tides"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the season when the leaves fall from the trees",
+            "example": "in the _____ of 1973"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a sudden decline in strength or number or importance",
+            "example": "the _____ of the House of Hapsburg"
+          }
+        ]
+      },
+      "fault": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "an imperfection in an object or machine",
+            "example": "The toaster has a number of _____ \u2013 I had to take it back to the retailer."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "responsibility for a bad situation or event",
+            "example": "The mistake was completely my _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the quality of being inadequate or falling short of perfection",
+            "example": "I have a number of _____ in my personality."
+          }
+        ]
+      },
+      "tall": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "lofty in style",
+            "example": "They engaged in so much _____ talk."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a garment size for a tall person",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "impressively difficult",
+            "example": "It was a _____ day."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "acc",
+      "act",
+      "actual",
+      "actually",
+      "aft",
+      "all",
+      "alt",
+      "at",
+      "ata",
+      "call",
+      "cat",
+      "clay",
+      "fact",
+      "faculty",
+      "fall",
+      "fat",
+      "fatal",
+      "fatty",
+      "fault",
+      "fay",
+      "flat",
+      "lac",
+      "lat",
+      "lay",
+      "tall",
+      "tat",
+      "taut",
+      "yay"
+    ]
+  }
+}
