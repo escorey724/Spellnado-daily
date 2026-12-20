@@ -1,220 +1,235 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-19",
-  "puzzleIndex": 19,
+  "date": "2026-12-20",
+  "puzzleIndex": 20,
   "puzzle": {
-    "letters": "acfltuy",
-    "required": "a",
-    "wordCount": 29,
+    "letters": "eafhlrs",
+    "required": "e",
+    "wordCount": 81,
     "spangrams": [
-      "faculty"
+      "flashers"
     ],
-    "perfectSpangrams": [
-      "faculty"
-    ],
+    "perfectSpangrams": [],
     "hints": {
-      "a": {
+      "fees": {
         "senses": [
           {
-            "partOfSpeech": "article",
-            "definition": "One single thing, not a specific one.",
-            "example": "I saw _____ bird on the fence."
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "ease": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "freedom from constraint or embarrassment",
+            "example": "I am never at _____ with strangers"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "The first letter of the alphabet.",
-            "example": "The word apple starts with _____."
+            "definition": "freedom from difficulty or hardship or effort",
+            "example": "They rose through the ranks with apparent _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a freedom from financial difficulty that promotes a comfortable state",
+            "example": "a life of luxury and _____"
           }
         ]
       },
-      "at": {
+      "fear": {
         "senses": [
           {
-            "partOfSpeech": "preposition",
-            "definition": "In a place or a time.",
-            "example": "Meet me _____ the park."
+            "partOfSpeech": "noun",
+            "definition": "a feeling of profound respect for someone or something",
+            "example": "the _____ of God"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be uneasy or apprehensive about",
+            "example": "I _____ the results of the final exams"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be afraid or feel anxious or apprehensive about a possible or probable situation or event",
+            "example": "I _____ they might get aggressive."
           }
         ]
       },
-      "taut": {
+      "fraser": {
         "senses": [
           {
-            "partOfSpeech": "adjective",
-            "definition": "pulled or drawn tight",
-            "example": "_____ sails"
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "refresh": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "make (to feel) fresh",
+            "example": "The cool water _____ us"
           },
           {
-            "partOfSpeech": "adjective",
-            "definition": "subjected to great tension",
-            "example": "It was a _____ day."
+            "partOfSpeech": "verb",
+            "definition": "make fresh again",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "refresh one's memory",
+            "example": "They will _____ after lunch."
           }
         ]
       },
-      "fact": {
+      "safer": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a concept whose truth can be proved",
-            "example": "scientific hypotheses are not _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "an event known to have happened or something known to have existed",
-            "example": "your fears have no basis in _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a piece of information about circumstances that exist or events that have occurred",
-            "example": "first you must collect all the _____ of the case"
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
           }
-        ]
+        ],
+        "generic": true
       },
-      "call": {
+      "earl": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a request",
-            "example": "many _____ for Christmas stories"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a brief social visit",
-            "example": "senior professors' wives no longer make afternoon _____ on newcomers"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a telephone connection",
-            "example": "They reported several anonymous _____."
-          }
-        ]
-      },
-      "actual": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "existing in act or fact",
-            "example": "rocks and trees...the _____ world"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "being or existing at the present moment",
-            "example": "the ship's _____ position is 22 miles due south of Key West"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "presently existing in fact and not merely potential or possible",
-            "example": "the predicted temperature and the _____ temperature were markedly different"
-          }
-        ]
-      },
-      "flat": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a level tract of land",
-            "example": "the salt _____ of Utah"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "horizontally level",
-            "example": "a _____ roof"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "commercially inactive",
-            "example": "_____ sales for the month"
-          }
-        ]
-      },
-      "fall": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a movement downward",
-            "example": "the rise and _____ of the tides"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the season when the leaves fall from the trees",
-            "example": "in the _____ of 1973"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a sudden decline in strength or number or importance",
-            "example": "the _____ of the House of Hapsburg"
-          }
-        ]
-      },
-      "fault": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "an imperfection in an object or machine",
-            "example": "The toaster has a number of _____ \u2013 I had to take it back to the retailer."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "responsibility for a bad situation or event",
-            "example": "The mistake was completely my _____."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the quality of being inadequate or falling short of perfection",
-            "example": "I have a number of _____ in my personality."
-          }
-        ]
-      },
-      "tall": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "lofty in style",
-            "example": "They engaged in so much _____ talk."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a garment size for a tall person",
+            "definition": "a British peer ranking below a marquess and above a viscount",
             "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "impressively difficult",
-            "example": "It was a _____ day."
           }
         ]
+      },
+      "sees": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "sell": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the activity of persuading someone to buy",
+            "example": "it was a hard _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "persuade somebody to accept something",
+            "example": "The French try to _____ us their image as great lovers"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be sold at a certain price or in a certain way",
+            "example": "These books _____ like hot cakes"
+          }
+        ]
+      },
+      "fares": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
       }
     },
     "answers": [
-      "a",
-      "acc",
-      "act",
-      "actual",
-      "actually",
-      "aft",
-      "all",
-      "alt",
-      "at",
-      "ata",
-      "call",
-      "cat",
-      "clay",
-      "fact",
-      "faculty",
-      "fall",
-      "fat",
-      "fatal",
-      "fatty",
-      "fault",
-      "fay",
-      "flat",
-      "lac",
-      "lat",
-      "lay",
-      "tall",
-      "tat",
-      "taut",
-      "yay"
+      "ale",
+      "are",
+      "area",
+      "areas",
+      "assess",
+      "ear",
+      "earl",
+      "ears",
+      "ease",
+      "eel",
+      "elf",
+      "else",
+      "era",
+      "ere",
+      "err",
+      "false",
+      "fare",
+      "fares",
+      "fear",
+      "fears",
+      "fee",
+      "feel",
+      "feels",
+      "fees",
+      "fell",
+      "flashers",
+      "flesh",
+      "fraser",
+      "free",
+      "fresh",
+      "he",
+      "hear",
+      "heel",
+      "her",
+      "here",
+      "herself",
+      "href",
+      "laser",
+      "lea",
+      "leaf",
+      "lease",
+      "lee",
+      "less",
+      "lesser",
+      "rare",
+      "real",
+      "rear",
+      "reef",
+      "reel",
+      "ref",
+      "refer",
+      "referral",
+      "referrals",
+      "refers",
+      "refresh",
+      "release",
+      "releases",
+      "res",
+      "reseller",
+      "safe",
+      "safer",
+      "sale",
+      "sales",
+      "sea",
+      "seal",
+      "seas",
+      "see",
+      "sees",
+      "self",
+      "sell",
+      "seller",
+      "sellers",
+      "sells",
+      "ser",
+      "share",
+      "shares",
+      "she",
+      "sheaf",
+      "sheer",
+      "shelf",
+      "shell"
     ]
   }
 }

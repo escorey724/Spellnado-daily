@@ -1,0 +1,235 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-20",
+  "puzzleIndex": 20,
+  "puzzle": {
+    "letters": "eafhlrs",
+    "required": "e",
+    "wordCount": 81,
+    "spangrams": [
+      "flashers"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "fees": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "ease": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "freedom from constraint or embarrassment",
+            "example": "I am never at _____ with strangers"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "freedom from difficulty or hardship or effort",
+            "example": "They rose through the ranks with apparent _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a freedom from financial difficulty that promotes a comfortable state",
+            "example": "a life of luxury and _____"
+          }
+        ]
+      },
+      "fear": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a feeling of profound respect for someone or something",
+            "example": "the _____ of God"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be uneasy or apprehensive about",
+            "example": "I _____ the results of the final exams"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be afraid or feel anxious or apprehensive about a possible or probable situation or event",
+            "example": "I _____ they might get aggressive."
+          }
+        ]
+      },
+      "fraser": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "refresh": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "make (to feel) fresh",
+            "example": "The cool water _____ us"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "make fresh again",
+            "example": "They will _____ after lunch."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "refresh one's memory",
+            "example": "They will _____ after lunch."
+          }
+        ]
+      },
+      "safer": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "earl": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a British peer ranking below a marquess and above a viscount",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "sees": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "sell": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the activity of persuading someone to buy",
+            "example": "it was a hard _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "persuade somebody to accept something",
+            "example": "The French try to _____ us their image as great lovers"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be sold at a certain price or in a certain way",
+            "example": "These books _____ like hot cakes"
+          }
+        ]
+      },
+      "fares": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      }
+    },
+    "answers": [
+      "ale",
+      "are",
+      "area",
+      "areas",
+      "assess",
+      "ear",
+      "earl",
+      "ears",
+      "ease",
+      "eel",
+      "elf",
+      "else",
+      "era",
+      "ere",
+      "err",
+      "false",
+      "fare",
+      "fares",
+      "fear",
+      "fears",
+      "fee",
+      "feel",
+      "feels",
+      "fees",
+      "fell",
+      "flashers",
+      "flesh",
+      "fraser",
+      "free",
+      "fresh",
+      "he",
+      "hear",
+      "heel",
+      "her",
+      "here",
+      "herself",
+      "href",
+      "laser",
+      "lea",
+      "leaf",
+      "lease",
+      "lee",
+      "less",
+      "lesser",
+      "rare",
+      "real",
+      "rear",
+      "reef",
+      "reel",
+      "ref",
+      "refer",
+      "referral",
+      "referrals",
+      "refers",
+      "refresh",
+      "release",
+      "releases",
+      "res",
+      "reseller",
+      "safe",
+      "safer",
+      "sale",
+      "sales",
+      "sea",
+      "seal",
+      "seas",
+      "see",
+      "sees",
+      "self",
+      "sell",
+      "seller",
+      "sellers",
+      "sells",
+      "ser",
+      "share",
+      "shares",
+      "she",
+      "sheaf",
+      "sheer",
+      "shelf",
+      "shell"
+    ]
+  }
+}
