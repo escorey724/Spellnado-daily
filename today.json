@@ -1,18 +1,18 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-20",
-  "puzzleIndex": 20,
+  "date": "2026-12-21",
+  "puzzleIndex": 21,
   "puzzle": {
-    "letters": "eafhlrs",
+    "letters": "edlpru",
     "required": "e",
-    "wordCount": 81,
+    "wordCount": 40,
     "spangrams": [
-      "flashers"
+      "prelude"
     ],
     "perfectSpangrams": [],
     "hints": {
-      "fees": {
+      "perl": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -22,214 +22,169 @@
         ],
         "generic": true
       },
-      "ease": {
+      "dell": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "freedom from constraint or embarrassment",
-            "example": "I am never at _____ with strangers"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "freedom from difficulty or hardship or effort",
-            "example": "They rose through the ranks with apparent _____."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a freedom from financial difficulty that promotes a comfortable state",
-            "example": "a life of luxury and _____"
-          }
-        ]
-      },
-      "fear": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a feeling of profound respect for someone or something",
-            "example": "the _____ of God"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "be uneasy or apprehensive about",
-            "example": "I _____ the results of the final exams"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "be afraid or feel anxious or apprehensive about a possible or probable situation or event",
-            "example": "I _____ they might get aggressive."
-          }
-        ]
-      },
-      "fraser": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 6-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ______"
-          }
-        ],
-        "generic": true
-      },
-      "refresh": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "make (to feel) fresh",
-            "example": "The cool water _____ us"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "make fresh again",
-            "example": "They will _____ after lunch."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "refresh one's memory",
-            "example": "They will _____ after lunch."
-          }
-        ]
-      },
-      "safer": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 5-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _____"
-          }
-        ],
-        "generic": true
-      },
-      "earl": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a British peer ranking below a marquess and above a viscount",
+            "definition": "a small wooded hollow",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "sees": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "sell": {
+      "prep": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "the activity of persuading someone to buy",
-            "example": "it was a hard _____"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "persuade somebody to accept something",
-            "example": "The French try to _____ us their image as great lovers"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "be sold at a certain price or in a certain way",
-            "example": "These books _____ like hot cakes"
+            "definition": "preparatory school work done outside school (especially at home)",
+            "example": "The _____ was easy to notice."
           }
         ]
       },
-      "fares": {
+      "pure": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 5-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _____"
+            "partOfSpeech": "adjective",
+            "definition": "free of extraneous elements of any kind",
+            "example": "_____ air and water"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "without qualification",
+            "example": "It was a _____ day."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "free from discordant qualities",
+            "example": "It was a _____ day."
           }
-        ],
-        "generic": true
+        ]
+      },
+      "upper": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "higher in place or position",
+            "example": "the _____ bunk"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "superior in rank or accomplishment",
+            "example": "the _____ half of the class"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the higher of two berths",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "ruled": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "subject to a ruling authority",
+            "example": "the _____ mass"
+          }
+        ]
+      },
+      "prude": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person excessively concerned about propriety and decorum",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "pepper": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "add pepper to",
+            "example": "_____ the soup"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "climber having dark red berries (peppercorns) when fully ripe",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "pungent seasoning from the berry of the common pepper plant of East India",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "rule": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the duration of a monarch's or government's power",
+            "example": "during the _____ of Elizabeth"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a principle or condition that customarily governs behavior",
+            "example": "It was their _____ to take a walk before breakfast."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a standard procedure for solving a class of mathematical problems",
+            "example": "The student determined the upper bound with Descartes' _____ of signs."
+          }
+        ]
+      },
+      "deer": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "distinguished from Bovidae by the male's having solid deciduous antlers",
+            "example": "The _____ was easy to notice."
+          }
+        ]
       }
     },
     "answers": [
-      "ale",
-      "are",
-      "area",
-      "areas",
-      "assess",
-      "ear",
-      "earl",
-      "ears",
-      "ease",
+      "deep",
+      "deeper",
+      "deer",
+      "dell",
+      "delude",
+      "der",
+      "dude",
+      "due",
+      "dupe",
       "eel",
-      "elf",
-      "else",
-      "era",
+      "elder",
+      "elude",
       "ere",
+      "erp",
       "err",
-      "false",
-      "fare",
-      "fares",
-      "fear",
-      "fears",
-      "fee",
-      "feel",
-      "feels",
-      "fees",
-      "fell",
-      "flashers",
-      "flesh",
-      "fraser",
-      "free",
-      "fresh",
-      "he",
-      "hear",
-      "heel",
-      "her",
-      "here",
-      "herself",
-      "href",
-      "laser",
-      "lea",
-      "leaf",
-      "lease",
+      "eur",
+      "led",
       "lee",
-      "less",
-      "lesser",
-      "rare",
-      "real",
-      "rear",
-      "reef",
+      "leu",
+      "peer",
+      "pep",
+      "pepper",
+      "per",
+      "perl",
+      "pre",
+      "prelude",
+      "prep",
+      "prude",
+      "pulled",
+      "pure",
+      "purple",
+      "red",
+      "reed",
       "reel",
-      "ref",
-      "refer",
-      "referral",
-      "referrals",
-      "refers",
-      "refresh",
-      "release",
-      "releases",
-      "res",
-      "reseller",
-      "safe",
-      "safer",
-      "sale",
-      "sales",
-      "sea",
-      "seal",
-      "seas",
-      "see",
-      "sees",
-      "self",
-      "sell",
-      "seller",
-      "sellers",
-      "sells",
-      "ser",
-      "share",
-      "shares",
-      "she",
-      "sheaf",
-      "sheer",
-      "shelf",
-      "shell"
+      "rep",
+      "repel",
+      "rue",
+      "rule",
+      "ruled",
+      "upper"
     ]
   }
 }

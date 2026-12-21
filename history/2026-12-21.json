@@ -1,0 +1,190 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-21",
+  "puzzleIndex": 21,
+  "puzzle": {
+    "letters": "edlpru",
+    "required": "e",
+    "wordCount": 40,
+    "spangrams": [
+      "prelude"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "perl": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "dell": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a small wooded hollow",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "prep": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "preparatory school work done outside school (especially at home)",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "pure": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "free of extraneous elements of any kind",
+            "example": "_____ air and water"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "without qualification",
+            "example": "It was a _____ day."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "free from discordant qualities",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "upper": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "higher in place or position",
+            "example": "the _____ bunk"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "superior in rank or accomplishment",
+            "example": "the _____ half of the class"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the higher of two berths",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "ruled": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "subject to a ruling authority",
+            "example": "the _____ mass"
+          }
+        ]
+      },
+      "prude": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person excessively concerned about propriety and decorum",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "pepper": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "add pepper to",
+            "example": "_____ the soup"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "climber having dark red berries (peppercorns) when fully ripe",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "pungent seasoning from the berry of the common pepper plant of East India",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "rule": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the duration of a monarch's or government's power",
+            "example": "during the _____ of Elizabeth"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a principle or condition that customarily governs behavior",
+            "example": "It was their _____ to take a walk before breakfast."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a standard procedure for solving a class of mathematical problems",
+            "example": "The student determined the upper bound with Descartes' _____ of signs."
+          }
+        ]
+      },
+      "deer": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "distinguished from Bovidae by the male's having solid deciduous antlers",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "deep",
+      "deeper",
+      "deer",
+      "dell",
+      "delude",
+      "der",
+      "dude",
+      "due",
+      "dupe",
+      "eel",
+      "elder",
+      "elude",
+      "ere",
+      "erp",
+      "err",
+      "eur",
+      "led",
+      "lee",
+      "leu",
+      "peer",
+      "pep",
+      "pepper",
+      "per",
+      "perl",
+      "pre",
+      "prelude",
+      "prep",
+      "prude",
+      "pulled",
+      "pure",
+      "purple",
+      "red",
+      "reed",
+      "reel",
+      "rep",
+      "repel",
+      "rue",
+      "rule",
+      "ruled",
+      "upper"
+    ]
+  }
+}
