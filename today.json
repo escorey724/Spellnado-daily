@@ -1,18 +1,75 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-21",
-  "puzzleIndex": 21,
+  "date": "2026-12-22",
+  "puzzleIndex": 22,
   "puzzle": {
-    "letters": "edlpru",
-    "required": "e",
-    "wordCount": 40,
+    "letters": "naistu",
+    "required": "n",
+    "wordCount": 38,
     "spangrams": [
-      "prelude"
+      "sustain"
     ],
     "perfectSpangrams": [],
     "hints": {
-      "perl": {
+      "an": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "A word like 'a', used before a vowel sound.",
+            "example": "She ate _____ apple."
+          }
+        ]
+      },
+      "titans": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "nuts": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "informal or slang terms for mentally irregular",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "saint": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "person of exceptional holiness",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "model of excellence or perfection of a kind",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person who has died and has been declared a saint by canonization",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "santa": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "issn": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -22,169 +79,108 @@
         ],
         "generic": true
       },
-      "dell": {
+      "nissan": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "unit": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a small wooded hollow",
-            "example": "The _____ was easy to notice."
+            "definition": "a single undivided whole",
+            "example": "an idea is not a _____ that can be moved from one brain to another"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an organization regarded as part of a larger social group",
+            "example": "the coach said the offensive _____ did a good job"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "any division of quantity accepted as a standard of measurement or exchange",
+            "example": "the dollar is the _____ States _____ of currency"
           }
         ]
       },
-      "prep": {
+      "anti": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "preparatory school work done outside school (especially at home)",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "pure": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "free of extraneous elements of any kind",
-            "example": "_____ air and water"
+            "definition": "a person who is opposed (to an action or policy or practice etc.)",
+            "example": "the _____ smelled victory after a long battle"
           },
           {
             "partOfSpeech": "adjective",
-            "definition": "without qualification",
+            "definition": "not in favor of (an action or proposal etc.)",
             "example": "It was a _____ day."
+          }
+        ]
+      },
+      "instant": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a very short time, such as the time it takes the eye to blink or the heart to beat",
+            "example": "I'll be there in an _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a particular point in time",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "adjective",
-            "definition": "free from discordant qualities",
+            "definition": "demanding attention",
             "example": "It was a _____ day."
-          }
-        ]
-      },
-      "upper": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "higher in place or position",
-            "example": "the _____ bunk"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "superior in rank or accomplishment",
-            "example": "the _____ half of the class"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the higher of two berths",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "ruled": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "subject to a ruling authority",
-            "example": "the _____ mass"
-          }
-        ]
-      },
-      "prude": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a person excessively concerned about propriety and decorum",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "pepper": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "add pepper to",
-            "example": "_____ the soup"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "climber having dark red berries (peppercorns) when fully ripe",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "pungent seasoning from the berry of the common pepper plant of East India",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "rule": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "the duration of a monarch's or government's power",
-            "example": "during the _____ of Elizabeth"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a principle or condition that customarily governs behavior",
-            "example": "It was their _____ to take a walk before breakfast."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a standard procedure for solving a class of mathematical problems",
-            "example": "The student determined the upper bound with Descartes' _____ of signs."
-          }
-        ]
-      },
-      "deer": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "distinguished from Bovidae by the male's having solid deciduous antlers",
-            "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "deep",
-      "deeper",
-      "deer",
-      "dell",
-      "delude",
-      "der",
-      "dude",
-      "due",
-      "dupe",
-      "eel",
-      "elder",
-      "elude",
-      "ere",
-      "erp",
-      "err",
-      "eur",
-      "led",
-      "lee",
-      "leu",
-      "peer",
-      "pep",
-      "pepper",
-      "per",
-      "perl",
-      "pre",
-      "prelude",
-      "prep",
-      "prude",
-      "pulled",
-      "pure",
-      "purple",
-      "red",
-      "reed",
-      "reel",
-      "rep",
-      "repel",
-      "rue",
-      "rule",
-      "ruled",
-      "upper"
+      "an",
+      "ant",
+      "anti",
+      "asian",
+      "asin",
+      "asn",
+      "assistant",
+      "in",
+      "inn",
+      "inns",
+      "ins",
+      "instant",
+      "int",
+      "issn",
+      "nasa",
+      "nissan",
+      "nit",
+      "nun",
+      "nut",
+      "nuts",
+      "saint",
+      "saints",
+      "san",
+      "sans",
+      "santa",
+      "satin",
+      "sin",
+      "stan",
+      "stint",
+      "sun",
+      "sustain",
+      "taint",
+      "tan",
+      "tin",
+      "titans",
+      "uni",
+      "unit",
+      "units"
     ]
   }
 }
