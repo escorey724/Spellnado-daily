@@ -1,0 +1,199 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-23",
+  "puzzleIndex": 23,
+  "puzzle": {
+    "letters": "ofgilnw",
+    "required": "o",
+    "wordCount": 44,
+    "spangrams": [
+      "following"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "onion": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "A round vegetable with layers that can make your eyes water.",
+            "example": "She chopped an _____ for the soup."
+          }
+        ]
+      },
+      "glow": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a feeling of considerable warmth",
+            "example": "the _____ of new love"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be exuberant or high-spirited",
+            "example": "Make the people's hearts _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "shine intensely, as if with heat",
+            "example": "The coals were _____ in the dark"
+          }
+        ]
+      },
+      "going": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "advancing toward a goal",
+            "example": "Persuading them was easy _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of departing",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "in full operation",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "willow": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a textile machine having a system of revolving spikes for opening and cleaning raw textile fibers",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "foil": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a piece of thin and flexible sheet metal",
+            "example": "the photographic film was wrapped in _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "anything that serves by contrast to call attention to another thing's good qualities",
+            "example": "pretty girls like plain friends as _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a device consisting of a flat or curved piece (as a metal plate) so that its surface reacts to the water it is passing through",
+            "example": "the fins of a fish act as hydrofoils"
+          }
+        ]
+      },
+      "ongoing": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "currently happening",
+            "example": "There was an _____ economic crisis in the country."
+          }
+        ]
+      },
+      "lion": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a celebrity who is lionized (much sought after)",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "large gregarious predatory feline of Africa and India having a tawny coat with a shaggy mane in the male",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "info": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a message received and understood",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "follow": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "be next",
+            "example": "Mary plays best, with John and Sue _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "be later in time",
+            "example": "Tuesday always _____ Monday"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "grasp the meaning",
+            "example": "Can you _____ their argument?"
+          }
+        ]
+      },
+      "login": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      }
+    },
+    "answers": [
+      "flow",
+      "fog",
+      "foil",
+      "follow",
+      "following",
+      "foo",
+      "fool",
+      "glow",
+      "go",
+      "going",
+      "golf",
+      "goo",
+      "info",
+      "ion",
+      "lion",
+      "log",
+      "logging",
+      "login",
+      "logo",
+      "lol",
+      "long",
+      "loo",
+      "low",
+      "no",
+      "nog",
+      "non",
+      "noon",
+      "now",
+      "of",
+      "off",
+      "oil",
+      "on",
+      "ongoing",
+      "onion",
+      "ooo",
+      "ow",
+      "owl",
+      "own",
+      "willow",
+      "wolf",
+      "won",
+      "woo",
+      "wool",
+      "wow"
+    ]
+  }
+}
