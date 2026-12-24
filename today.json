@@ -1,199 +1,279 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-23",
-  "puzzleIndex": 23,
+  "date": "2026-12-24",
+  "puzzleIndex": 24,
   "puzzle": {
-    "letters": "ofgilnw",
-    "required": "o",
-    "wordCount": 44,
+    "letters": "aegnprt",
+    "required": "a",
+    "wordCount": 100,
     "spangrams": [
-      "following"
+      "pregnant"
     ],
     "perfectSpangrams": [],
     "hints": {
-      "onion": {
+      "a": {
         "senses": [
           {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
             "partOfSpeech": "noun",
-            "definition": "A round vegetable with layers that can make your eyes water.",
-            "example": "She chopped an _____ for the soup."
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
           }
         ]
       },
-      "glow": {
+      "an": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a feeling of considerable warmth",
-            "example": "the _____ of new love"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "be exuberant or high-spirited",
-            "example": "Make the people's hearts _____"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "shine intensely, as if with heat",
-            "example": "The coals were _____ in the dark"
+            "partOfSpeech": "article",
+            "definition": "A word like 'a', used before a vowel sound.",
+            "example": "She ate _____ apple."
           }
         ]
       },
-      "going": {
+      "at": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "advancing toward a goal",
-            "example": "Persuading them was easy _____."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the act of departing",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "in full operation",
-            "example": "It was a _____ day."
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
           }
         ]
       },
-      "willow": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a textile machine having a system of revolving spikes for opening and cleaning raw textile fibers",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "foil": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a piece of thin and flexible sheet metal",
-            "example": "the photographic film was wrapped in _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "anything that serves by contrast to call attention to another thing's good qualities",
-            "example": "pretty girls like plain friends as _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a device consisting of a flat or curved piece (as a metal plate) so that its surface reacts to the water it is passing through",
-            "example": "the fins of a fish act as hydrofoils"
-          }
-        ]
-      },
-      "ongoing": {
+      "great": {
         "senses": [
           {
             "partOfSpeech": "adjective",
-            "definition": "currently happening",
-            "example": "There was an _____ economic crisis in the country."
+            "definition": "Very good or important.",
+            "example": "You did a _____ job on that story."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "Very large.",
+            "example": "A _____ wind knocked over the chair."
           }
         ]
       },
-      "lion": {
+      "part": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a celebrity who is lionized (much sought after)",
+            "definition": "a portion of a natural object",
+            "example": "they analyzed the river into three _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an actor's portrayal of someone in a play",
+            "example": "I played the _____ of Desdemona in a local play."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "something less than the whole of a human artifact",
+            "example": "the rear _____ of the house"
+          }
+        ]
+      },
+      "retreat": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "withdrawal for prayer and study and meditation",
+            "example": "the religious _____ is a form of vacation activity"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a signal to begin a withdrawal from a dangerous position",
+            "example": "With the battle going badly, the commander sounded the _____."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "move away, as for privacy",
+            "example": "The Pope _____ to Castelgondolfo every summer"
+          }
+        ]
+      },
+      "rare": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "having low density",
+            "example": "_____ gasses"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "not widely distributed",
+            "example": "_____ herbs"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "of meat, cooked a short time",
+            "example": "I ordered my steak cooked _____."
+          }
+        ]
+      },
+      "partner": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "act as a partner",
+            "example": "Astaire _____ Rogers"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person's partner in marriage",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "large gregarious predatory feline of Africa and India having a tawny coat with a shaggy mane in the male",
+            "definition": "a person who is a member of a partnership",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "info": {
+      "grant": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "let have",
+            "example": "_____ permission"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "allow to have",
+            "example": "_____ a privilege"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "transfer by deed",
+            "example": "_____ land"
+          }
+        ]
+      },
+      "pattern": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a message received and understood",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "follow": {
-        "senses": [
+            "definition": "a model considered worthy of imitation",
+            "example": "the American constitution has provided a _____ for many republics"
+          },
           {
-            "partOfSpeech": "verb",
-            "definition": "be next",
-            "example": "Mary plays best, with John and Sue _____"
+            "partOfSpeech": "noun",
+            "definition": "the path that is prescribed for an airplane that is preparing to land at an airport",
+            "example": "the traffic _____ around O'Hare are very crowded"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "be later in time",
-            "example": "Tuesday always _____ Monday"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "grasp the meaning",
-            "example": "Can you _____ their argument?"
+            "definition": "form a pattern",
+            "example": "These sentences _____ like the ones we studied before"
           }
         ]
-      },
-      "login": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 5-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _____"
-          }
-        ],
-        "generic": true
       }
     },
     "answers": [
-      "flow",
-      "fog",
-      "foil",
-      "follow",
-      "following",
-      "foo",
-      "fool",
-      "glow",
-      "go",
-      "going",
-      "golf",
-      "goo",
-      "info",
-      "ion",
-      "lion",
-      "log",
-      "logging",
-      "login",
-      "logo",
-      "lol",
-      "long",
-      "loo",
-      "low",
-      "no",
-      "nog",
-      "non",
-      "noon",
-      "now",
-      "of",
-      "off",
-      "oil",
-      "on",
-      "ongoing",
-      "onion",
-      "ooo",
-      "ow",
-      "owl",
-      "own",
-      "willow",
-      "wolf",
-      "won",
-      "woo",
-      "wool",
-      "wow"
+      "a",
+      "age",
+      "agent",
+      "aggregate",
+      "agree",
+      "an",
+      "anger",
+      "ant",
+      "antenna",
+      "apart",
+      "ape",
+      "apparent",
+      "appear",
+      "apr",
+      "apt",
+      "are",
+      "area",
+      "arena",
+      "arg",
+      "arrange",
+      "art",
+      "at",
+      "ata",
+      "ate",
+      "ear",
+      "earn",
+      "eat",
+      "engage",
+      "epa",
+      "era",
+      "gag",
+      "gage",
+      "gang",
+      "gap",
+      "gape",
+      "garage",
+      "garner",
+      "gate",
+      "gear",
+      "generate",
+      "grant",
+      "great",
+      "greater",
+      "nag",
+      "nap",
+      "near",
+      "negate",
+      "pa",
+      "paean",
+      "page",
+      "pan",
+      "pang",
+      "pap",
+      "paper",
+      "par",
+      "para",
+      "parent",
+      "part",
+      "partner",
+      "pat",
+      "patent",
+      "pattern",
+      "pea",
+      "penetrate",
+      "prate",
+      "pregnant",
+      "prepare",
+      "rag",
+      "rage",
+      "ran",
+      "range",
+      "ranger",
+      "rant",
+      "rap",
+      "rapt",
+      "rare",
+      "rat",
+      "rate",
+      "reaper",
+      "rear",
+      "reggae",
+      "repartee",
+      "repeat",
+      "retreat",
+      "rna",
+      "tag",
+      "tan",
+      "tanner",
+      "tap",
+      "tape",
+      "taper",
+      "tar",
+      "target",
+      "tat",
+      "tea",
+      "tear",
+      "teenage",
+      "tenant",
+      "trap",
+      "treat"
     ]
   }
 }
