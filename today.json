@@ -1,16 +1,18 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-24",
-  "puzzleIndex": 24,
+  "date": "2026-12-25",
+  "puzzleIndex": 25,
   "puzzle": {
-    "letters": "aegnprt",
+    "letters": "acdekp",
     "required": "a",
-    "wordCount": 100,
+    "wordCount": 28,
     "spangrams": [
-      "pregnant"
+      "packed"
     ],
-    "perfectSpangrams": [],
+    "perfectSpangrams": [
+      "packed"
+    ],
     "hints": {
       "a": {
         "senses": [
@@ -26,254 +28,183 @@
           }
         ]
       },
-      "an": {
-        "senses": [
-          {
-            "partOfSpeech": "article",
-            "definition": "A word like 'a', used before a vowel sound.",
-            "example": "She ate _____ apple."
-          }
-        ]
-      },
-      "at": {
-        "senses": [
-          {
-            "partOfSpeech": "preposition",
-            "definition": "In a place or a time.",
-            "example": "Meet me _____ the park."
-          }
-        ]
-      },
-      "great": {
+      "dead": {
         "senses": [
           {
             "partOfSpeech": "adjective",
-            "definition": "Very good or important.",
-            "example": "You did a _____ job on that story."
+            "definition": "No longer living.",
+            "example": "In fall, the _____ leaves blow across the yard."
           },
           {
             "partOfSpeech": "adjective",
-            "definition": "Very large.",
-            "example": "A _____ wind knocked over the chair."
+            "definition": "Not working or out of power.",
+            "example": "The flashlight is _____ because the batteries ran out."
           }
         ]
       },
-      "part": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a portion of a natural object",
-            "example": "they analyzed the river into three _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "an actor's portrayal of someone in a play",
-            "example": "I played the _____ of Desdemona in a local play."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "something less than the whole of a human artifact",
-            "example": "the rear _____ of the house"
-          }
-        ]
-      },
-      "retreat": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "withdrawal for prayer and study and meditation",
-            "example": "the religious _____ is a form of vacation activity"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a signal to begin a withdrawal from a dangerous position",
-            "example": "With the battle going badly, the commander sounded the _____."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "move away, as for privacy",
-            "example": "The Pope _____ to Castelgondolfo every summer"
-          }
-        ]
-      },
-      "rare": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "having low density",
-            "example": "_____ gasses"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "not widely distributed",
-            "example": "_____ herbs"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "of meat, cooked a short time",
-            "example": "I ordered my steak cooked _____."
-          }
-        ]
-      },
-      "partner": {
+      "accede": {
         "senses": [
           {
             "partOfSpeech": "verb",
-            "definition": "act as a partner",
-            "example": "Astaire _____ Rogers"
+            "definition": "to take on duties or office",
+            "example": "I acceded to the throne when I was only ten years old."
           },
           {
+            "partOfSpeech": "verb",
+            "definition": "to agree or express agreement",
+            "example": "I do _____ that we should discuss this more later."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to yield to another's wish or opinion",
+            "example": "I can _____ to your wishes this time."
+          }
+        ]
+      },
+      "cape": {
+        "senses": [
+          {
             "partOfSpeech": "noun",
-            "definition": "a person's partner in marriage",
+            "definition": "a sleeveless garment like a cloak but shorter",
             "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a person who is a member of a partnership",
+            "definition": "a strip of land projecting into a body of water",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "grant": {
+      "added": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "let have",
-            "example": "_____ permission"
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "decade": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a period of 10 years",
+            "example": "The _____ was easy to notice."
           },
           {
-            "partOfSpeech": "verb",
-            "definition": "allow to have",
-            "example": "_____ a privilege"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "transfer by deed",
-            "example": "_____ land"
+            "partOfSpeech": "noun",
+            "definition": "the cardinal number that is the sum of nine and one",
+            "example": "The _____ was easy to notice."
           }
         ]
       },
-      "pattern": {
+      "pack": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "a model considered worthy of imitation",
-            "example": "the American constitution has provided a _____ for many republics"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the path that is prescribed for an airplane that is preparing to land at an airport",
-            "example": "the traffic _____ around O'Hare are very crowded"
+            "partOfSpeech": "verb",
+            "definition": "fill to capacity",
+            "example": "This singer always _____ the concert halls"
           },
           {
             "partOfSpeech": "verb",
-            "definition": "form a pattern",
-            "example": "These sentences _____ like the ones we studied before"
+            "definition": "seal with packing",
+            "example": "_____ the faucet"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "hike with a backpack",
+            "example": "Every summer they are backpacking in the Rockies"
+          }
+        ]
+      },
+      "peace": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a treaty to cease hostilities",
+            "example": "_____ came on November 11th"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the general security of public places",
+            "example": "They were arrested for disturbing the _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "harmonious relations",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "pace": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the distance covered by a step",
+            "example": "I stepped off ten _____ from the old tree and began to dig for the treasure."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the relative speed of progress or change",
+            "example": "I lived at a fast _____."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "go at a pace",
+            "example": "The horse paced"
+          }
+        ]
+      },
+      "cake": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to form a coat over",
+            "example": "Snow caked the ground for most of January."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "small flat mass of chopped food",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a block of solid substance (such as soap or wax)",
+            "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
       "a",
-      "age",
-      "agent",
-      "aggregate",
-      "agree",
-      "an",
-      "anger",
-      "ant",
-      "antenna",
-      "apart",
+      "acc",
+      "accede",
+      "ace",
+      "ad",
+      "add",
+      "added",
       "ape",
-      "apparent",
-      "appear",
-      "apr",
-      "apt",
-      "are",
-      "area",
-      "arena",
-      "arg",
-      "arrange",
-      "art",
-      "at",
-      "ata",
-      "ate",
-      "ear",
-      "earn",
-      "eat",
-      "engage",
+      "cad",
+      "cake",
+      "cap",
+      "cape",
+      "dad",
+      "dead",
+      "decade",
       "epa",
-      "era",
-      "gag",
-      "gage",
-      "gang",
-      "gap",
-      "gape",
-      "garage",
-      "garner",
-      "gate",
-      "gear",
-      "generate",
-      "grant",
-      "great",
-      "greater",
-      "nag",
-      "nap",
-      "near",
-      "negate",
       "pa",
-      "paean",
-      "page",
-      "pan",
-      "pang",
+      "pac",
+      "pace",
+      "pack",
+      "packed",
+      "pad",
+      "padded",
       "pap",
-      "paper",
-      "par",
-      "para",
-      "parent",
-      "part",
-      "partner",
-      "pat",
-      "patent",
-      "pattern",
+      "pda",
       "pea",
-      "penetrate",
-      "prate",
-      "pregnant",
-      "prepare",
-      "rag",
-      "rage",
-      "ran",
-      "range",
-      "ranger",
-      "rant",
-      "rap",
-      "rapt",
-      "rare",
-      "rat",
-      "rate",
-      "reaper",
-      "rear",
-      "reggae",
-      "repartee",
-      "repeat",
-      "retreat",
-      "rna",
-      "tag",
-      "tan",
-      "tanner",
-      "tap",
-      "tape",
-      "taper",
-      "tar",
-      "target",
-      "tat",
-      "tea",
-      "tear",
-      "teenage",
-      "tenant",
-      "trap",
-      "treat"
+      "peace",
+      "peak"
     ]
   }
 }
