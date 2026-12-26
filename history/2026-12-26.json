@@ -1,0 +1,258 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-26",
+  "puzzleIndex": 26,
+  "puzzle": {
+    "letters": "iaclnpst",
+    "required": "i",
+    "wordCount": 118,
+    "spangrams": [
+      "applicants"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "i": {
+        "senses": [
+          {
+            "partOfSpeech": "pronoun",
+            "definition": "The word you use when you talk about yourself.",
+            "example": "_____ like to read before bed."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The ninth letter of the alphabet.",
+            "example": "Dot the _____ in the word bird."
+          }
+        ]
+      },
+      "tips": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "italia": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "classic": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "of or pertaining to or characteristic of the ancient Greek and Roman cultures",
+            "example": "classical mythology"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "of or relating to the most highly developed stage of an earlier civilisation and its culture",
+            "example": "_____ Cinese pottery"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a creation of the highest excellence",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "pics": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "nails": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "capital": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a center that is associated more than any other with some activity or product",
+            "example": "the crime _____ of Italy"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "one of the large alphabetic characters used as the first letter in writing or printing proper names and sometimes for emphasis",
+            "example": "printers once kept the type for _____ and for small letters in separate cases"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "uppercase",
+            "example": "_____ A"
+          }
+        ]
+      },
+      "spatial": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "pertaining to or involving or having the nature of space",
+            "example": "the first dimension to concentrate on is the _____ one"
+          }
+        ]
+      },
+      "latinas": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 7-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _______"
+          }
+        ],
+        "generic": true
+      },
+      "plains": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      }
+    },
+    "answers": [
+      "ail",
+      "alias",
+      "anti",
+      "applicant",
+      "applicants",
+      "ascii",
+      "asian",
+      "asin",
+      "assail",
+      "assist",
+      "assistant",
+      "assists",
+      "ati",
+      "atlantic",
+      "capital",
+      "captain",
+      "cialis",
+      "cincinnati",
+      "classic",
+      "classical",
+      "classics",
+      "clinic",
+      "clinical",
+      "clinics",
+      "clip",
+      "clips",
+      "i",
+      "ict",
+      "iii",
+      "ill",
+      "illicit",
+      "in",
+      "incl",
+      "initial",
+      "inn",
+      "inns",
+      "ins",
+      "install",
+      "instant",
+      "int",
+      "ips",
+      "is",
+      "isp",
+      "issn",
+      "ist",
+      "it",
+      "italia",
+      "italian",
+      "italic",
+      "its",
+      "latin",
+      "latina",
+      "latinas",
+      "lil",
+      "lip",
+      "lips",
+      "list",
+      "lists",
+      "lit",
+      "nail",
+      "nails",
+      "nil",
+      "nip",
+      "nissan",
+      "nit",
+      "pain",
+      "paint",
+      "palatial",
+      "panic",
+      "pci",
+      "pi",
+      "pic",
+      "picnic",
+      "pics",
+      "pill",
+      "pills",
+      "pin",
+      "pins",
+      "pip",
+      "pit",
+      "plain",
+      "plains",
+      "plastic",
+      "plastics",
+      "psi",
+      "sail",
+      "saint",
+      "saints",
+      "satin",
+      "sci",
+      "scintilla",
+      "scsi",
+      "sic",
+      "sin",
+      "sip",
+      "sis",
+      "sit",
+      "slip",
+      "spatial",
+      "spin",
+      "split",
+      "static",
+      "statistical",
+      "statistics",
+      "still",
+      "stint",
+      "tacit",
+      "tactics",
+      "tail",
+      "taint",
+      "tic",
+      "til",
+      "till",
+      "tin",
+      "tip",
+      "tips",
+      "titanic",
+      "titans"
+    ]
+  }
+}
