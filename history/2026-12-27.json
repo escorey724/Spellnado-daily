@@ -1,0 +1,201 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-27",
+  "puzzleIndex": 27,
+  "puzzle": {
+    "letters": "ieghnv",
+    "required": "i",
+    "wordCount": 21,
+    "spangrams": [
+      "inveigh"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "i": {
+        "senses": [
+          {
+            "partOfSpeech": "pronoun",
+            "definition": "The word you use when you talk about yourself.",
+            "example": "_____ like to read before bed."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The ninth letter of the alphabet.",
+            "example": "Dot the _____ in the word bird."
+          }
+        ]
+      },
+      "nine": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the cardinal number that is the sum of eight and one",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "one of four playing cards in a deck with nine pips on the face",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a team of professional baseball players who play and travel together",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "giving": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the imparting of news or promises etc",
+            "example": "They gave us an update and made a great show of the _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "disposing of property by voluntary transfer without receiving value in return",
+            "example": "the alumni followed a program of annual _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of giving",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "evening": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a later concluding time period",
+            "example": "it was the _____ of the Roman Empire"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the early part of night (from dinner until bedtime) spent in a special way",
+            "example": "an _____ at the opera"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the latter part of the day, the period of decreasing daylight from late afternoon until nightfall",
+            "example": "They enjoyed the light of the _____ across the lake."
+          }
+        ]
+      },
+      "give": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "occur",
+            "example": "what _____?"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "bestow",
+            "example": "_____ homage"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "dedicate",
+            "example": "_____ thought to"
+          }
+        ]
+      },
+      "engine": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "something used to achieve a purpose",
+            "example": "an _____ of change"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an instrument or machine that is used in warfare, such as a battering ram, catapult, artillery piece, etc.",
+            "example": "medieval _____ of war"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "motor that converts thermal energy to mechanical work",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "given": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "acknowledged as a supposition",
+            "example": "_____ the engine's condition, it is a wonder that it started"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an assumption that is taken for granted",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "ieee": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "viii": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "the Roman numeral for eight",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "high": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a high place",
+            "example": "they stood on _____ and observed the countryside"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a state of sustained elation",
+            "example": "I'm on a permanent _____ these days"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a lofty level or position or degree",
+            "example": "summer temperatures reached an all-time _____"
+          }
+        ]
+      }
+    },
+    "answers": [
+      "engine",
+      "evening",
+      "gig",
+      "gin",
+      "give",
+      "given",
+      "giving",
+      "hi",
+      "high",
+      "hiv",
+      "i",
+      "ieee",
+      "iii",
+      "in",
+      "ing",
+      "inn",
+      "inveigh",
+      "nine",
+      "vie",
+      "vii",
+      "viii"
+    ]
+  }
+}

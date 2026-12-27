@@ -1,14 +1,14 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-26",
-  "puzzleIndex": 26,
+  "date": "2026-12-27",
+  "puzzleIndex": 27,
   "puzzle": {
-    "letters": "iaclnpst",
+    "letters": "ieghnv",
     "required": "i",
-    "wordCount": 118,
+    "wordCount": 21,
     "spangrams": [
-      "applicants"
+      "inveigh"
     ],
     "perfectSpangrams": [],
     "hints": {
@@ -26,46 +26,116 @@
           }
         ]
       },
-      "tips": {
+      "nine": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 4-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ____"
-          }
-        ],
-        "generic": true
-      },
-      "italia": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 6-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ______"
-          }
-        ],
-        "generic": true
-      },
-      "classic": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "of or pertaining to or characteristic of the ancient Greek and Roman cultures",
-            "example": "classical mythology"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "of or relating to the most highly developed stage of an earlier civilisation and its culture",
-            "example": "_____ Cinese pottery"
+            "partOfSpeech": "noun",
+            "definition": "the cardinal number that is the sum of eight and one",
+            "example": "The _____ was easy to notice."
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a creation of the highest excellence",
+            "definition": "one of four playing cards in a deck with nine pips on the face",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a team of professional baseball players who play and travel together",
             "example": "The _____ was easy to notice."
           }
         ]
       },
-      "pics": {
+      "giving": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the imparting of news or promises etc",
+            "example": "They gave us an update and made a great show of the _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "disposing of property by voluntary transfer without receiving value in return",
+            "example": "the alumni followed a program of annual _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of giving",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "evening": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a later concluding time period",
+            "example": "it was the _____ of the Roman Empire"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the early part of night (from dinner until bedtime) spent in a special way",
+            "example": "an _____ at the opera"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the latter part of the day, the period of decreasing daylight from late afternoon until nightfall",
+            "example": "They enjoyed the light of the _____ across the lake."
+          }
+        ]
+      },
+      "give": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "occur",
+            "example": "what _____?"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "bestow",
+            "example": "_____ homage"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "dedicate",
+            "example": "_____ thought to"
+          }
+        ]
+      },
+      "engine": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "something used to achieve a purpose",
+            "example": "an _____ of change"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an instrument or machine that is used in warfare, such as a battering ram, catapult, artillery piece, etc.",
+            "example": "medieval _____ of war"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "motor that converts thermal energy to mechanical work",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "given": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "acknowledged as a supposition",
+            "example": "_____ the engine's condition, it is a wonder that it started"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an assumption that is taken for granted",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "ieee": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -75,184 +145,57 @@
         ],
         "generic": true
       },
-      "nails": {
-        "senses": [
-          {
-            "partOfSpeech": "",
-            "definition": "A 5-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _____"
-          }
-        ],
-        "generic": true
-      },
-      "capital": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a center that is associated more than any other with some activity or product",
-            "example": "the crime _____ of Italy"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "one of the large alphabetic characters used as the first letter in writing or printing proper names and sometimes for emphasis",
-            "example": "printers once kept the type for _____ and for small letters in separate cases"
-          },
-          {
-            "partOfSpeech": "adjective",
-            "definition": "uppercase",
-            "example": "_____ A"
-          }
-        ]
-      },
-      "spatial": {
+      "viii": {
         "senses": [
           {
             "partOfSpeech": "adjective",
-            "definition": "pertaining to or involving or having the nature of space",
-            "example": "the first dimension to concentrate on is the _____ one"
+            "definition": "the Roman numeral for eight",
+            "example": "It was a _____ day."
           }
         ]
       },
-      "latinas": {
+      "high": {
         "senses": [
           {
-            "partOfSpeech": "",
-            "definition": "A 7-letter word you can spell with today's letters.",
-            "example": "Can you find this word? _______"
-          }
-        ],
-        "generic": true
-      },
-      "plains": {
-        "senses": [
+            "partOfSpeech": "noun",
+            "definition": "a high place",
+            "example": "they stood on _____ and observed the countryside"
+          },
           {
-            "partOfSpeech": "",
-            "definition": "A 6-letter word you can spell with today's letters.",
-            "example": "Can you find this word? ______"
+            "partOfSpeech": "noun",
+            "definition": "a state of sustained elation",
+            "example": "I'm on a permanent _____ these days"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a lofty level or position or degree",
+            "example": "summer temperatures reached an all-time _____"
           }
-        ],
-        "generic": true
+        ]
       }
     },
     "answers": [
-      "ail",
-      "alias",
-      "anti",
-      "applicant",
-      "applicants",
-      "ascii",
-      "asian",
-      "asin",
-      "assail",
-      "assist",
-      "assistant",
-      "assists",
-      "ati",
-      "atlantic",
-      "capital",
-      "captain",
-      "cialis",
-      "cincinnati",
-      "classic",
-      "classical",
-      "classics",
-      "clinic",
-      "clinical",
-      "clinics",
-      "clip",
-      "clips",
+      "engine",
+      "evening",
+      "gig",
+      "gin",
+      "give",
+      "given",
+      "giving",
+      "hi",
+      "high",
+      "hiv",
       "i",
-      "ict",
+      "ieee",
       "iii",
-      "ill",
-      "illicit",
       "in",
-      "incl",
-      "initial",
+      "ing",
       "inn",
-      "inns",
-      "ins",
-      "install",
-      "instant",
-      "int",
-      "ips",
-      "is",
-      "isp",
-      "issn",
-      "ist",
-      "it",
-      "italia",
-      "italian",
-      "italic",
-      "its",
-      "latin",
-      "latina",
-      "latinas",
-      "lil",
-      "lip",
-      "lips",
-      "list",
-      "lists",
-      "lit",
-      "nail",
-      "nails",
-      "nil",
-      "nip",
-      "nissan",
-      "nit",
-      "pain",
-      "paint",
-      "palatial",
-      "panic",
-      "pci",
-      "pi",
-      "pic",
-      "picnic",
-      "pics",
-      "pill",
-      "pills",
-      "pin",
-      "pins",
-      "pip",
-      "pit",
-      "plain",
-      "plains",
-      "plastic",
-      "plastics",
-      "psi",
-      "sail",
-      "saint",
-      "saints",
-      "satin",
-      "sci",
-      "scintilla",
-      "scsi",
-      "sic",
-      "sin",
-      "sip",
-      "sis",
-      "sit",
-      "slip",
-      "spatial",
-      "spin",
-      "split",
-      "static",
-      "statistical",
-      "statistics",
-      "still",
-      "stint",
-      "tacit",
-      "tactics",
-      "tail",
-      "taint",
-      "tic",
-      "til",
-      "till",
-      "tin",
-      "tip",
-      "tips",
-      "titanic",
-      "titans"
+      "inveigh",
+      "nine",
+      "vie",
+      "vii",
+      "viii"
     ]
   }
 }
