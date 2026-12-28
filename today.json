@@ -1,141 +1,19 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-27",
-  "puzzleIndex": 27,
+  "date": "2026-12-28",
+  "puzzleIndex": 28,
   "puzzle": {
-    "letters": "ieghnv",
-    "required": "i",
-    "wordCount": 21,
+    "letters": "egmnst",
+    "required": "e",
+    "wordCount": 46,
     "spangrams": [
-      "inveigh"
+      "segment",
+      "segments"
     ],
     "perfectSpangrams": [],
     "hints": {
-      "i": {
-        "senses": [
-          {
-            "partOfSpeech": "pronoun",
-            "definition": "The word you use when you talk about yourself.",
-            "example": "_____ like to read before bed."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "The ninth letter of the alphabet.",
-            "example": "Dot the _____ in the word bird."
-          }
-        ]
-      },
-      "nine": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "the cardinal number that is the sum of eight and one",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "one of four playing cards in a deck with nine pips on the face",
-            "example": "The _____ was easy to notice."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a team of professional baseball players who play and travel together",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "giving": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "the imparting of news or promises etc",
-            "example": "They gave us an update and made a great show of the _____."
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "disposing of property by voluntary transfer without receiving value in return",
-            "example": "the alumni followed a program of annual _____"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the act of giving",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "evening": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "a later concluding time period",
-            "example": "it was the _____ of the Roman Empire"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the early part of night (from dinner until bedtime) spent in a special way",
-            "example": "an _____ at the opera"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "the latter part of the day, the period of decreasing daylight from late afternoon until nightfall",
-            "example": "They enjoyed the light of the _____ across the lake."
-          }
-        ]
-      },
-      "give": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "occur",
-            "example": "what _____?"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "bestow",
-            "example": "_____ homage"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "dedicate",
-            "example": "_____ thought to"
-          }
-        ]
-      },
-      "engine": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "something used to achieve a purpose",
-            "example": "an _____ of change"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "an instrument or machine that is used in warfare, such as a battering ram, catapult, artillery piece, etc.",
-            "example": "medieval _____ of war"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "motor that converts thermal energy to mechanical work",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "given": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "acknowledged as a supposition",
-            "example": "_____ the engine's condition, it is a wonder that it started"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "an assumption that is taken for granted",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "ieee": {
+      "sets": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -145,57 +23,192 @@
         ],
         "generic": true
       },
-      "viii": {
+      "meet": {
         "senses": [
           {
-            "partOfSpeech": "adjective",
-            "definition": "the Roman numeral for eight",
-            "example": "It was a _____ day."
+            "partOfSpeech": "verb",
+            "definition": "come together",
+            "example": "I'll probably see you at the _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "satisfy or fulfill",
+            "example": "_____ a need"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "satisfy a condition or restriction",
+            "example": "Does this paper _____ the requirements for the degree?"
           }
         ]
       },
-      "high": {
+      "seem": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "appear to exist",
+            "example": "There _____ no reason to go ahead with the project now"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "appearing to be true or probable",
+            "example": "It _____ that they are very gifted."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "appear to one's own mind or opinion",
+            "example": "I _____ to be misunderstood by everyone"
+          }
+        ]
+      },
+      "teen": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "being of the age 13 through 19",
+            "example": "teenage mothers"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a juvenile between the onset of puberty and maturity",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "stem": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "remove the stem from",
+            "example": "for automatic natural language processing, the words must be stemmed"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "cause to point inward",
+            "example": "_____ your skis"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "grow out of, have roots in, originate in",
+            "example": "The increase in the national debt _____ from the last war"
+          }
+        ]
+      },
+      "seems": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "sense": {
         "senses": [
           {
             "partOfSpeech": "noun",
-            "definition": "a high place",
-            "example": "they stood on _____ and observed the countryside"
+            "definition": "sound practical judgment",
+            "example": "Common _____ is not so common"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a state of sustained elation",
-            "example": "I'm on a permanent _____ these days"
+            "definition": "a general conscious awareness",
+            "example": "a _____ of security"
           },
           {
             "partOfSpeech": "noun",
-            "definition": "a lofty level or position or degree",
-            "example": "summer temperatures reached an all-time _____"
+            "definition": "a natural appreciation or ability",
+            "example": "a keen musical _____"
+          }
+        ]
+      },
+      "mess": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "soft semiliquid food",
+            "example": "a _____ of porridge"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a state of confusion and disorderliness",
+            "example": "the house was a _____"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "create a state of disorder in",
+            "example": "I _____ up my room while trying to find my passport."
+          }
+        ]
+      },
+      "mens": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "tenet": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a religious doctrine that is proclaimed as true without proof",
+            "example": "The _____ was easy to notice."
           }
         ]
       }
     },
     "answers": [
-      "engine",
-      "evening",
-      "gig",
-      "gin",
-      "give",
-      "given",
-      "giving",
-      "hi",
-      "high",
-      "hiv",
-      "i",
-      "ieee",
-      "iii",
-      "in",
-      "ing",
-      "inn",
-      "inveigh",
-      "nine",
-      "vie",
-      "vii",
-      "viii"
+      "egg",
+      "eggs",
+      "eng",
+      "ent",
+      "est",
+      "gee",
+      "gem",
+      "gen",
+      "gene",
+      "genes",
+      "get",
+      "gets",
+      "me",
+      "meet",
+      "meets",
+      "mem",
+      "men",
+      "mens",
+      "ment",
+      "mess",
+      "met",
+      "nest",
+      "net",
+      "see",
+      "seem",
+      "seems",
+      "seen",
+      "sees",
+      "segment",
+      "segments",
+      "sen",
+      "sense",
+      "sent",
+      "set",
+      "sets",
+      "ste",
+      "stem",
+      "tee",
+      "teem",
+      "teen",
+      "teens",
+      "ten",
+      "tenet",
+      "tent",
+      "test",
+      "tests"
     ]
   }
 }
