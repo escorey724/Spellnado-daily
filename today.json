@@ -1,19 +1,53 @@
 {
   "timezone": "America/Chicago",
   "epoch": "2026-09-01",
-  "date": "2026-12-28",
-  "puzzleIndex": 28,
+  "date": "2026-12-29",
+  "puzzleIndex": 29,
   "puzzle": {
-    "letters": "egmnst",
-    "required": "e",
+    "letters": "adilns",
+    "required": "a",
     "wordCount": 46,
     "spangrams": [
-      "segment",
-      "segments"
+      "island",
+      "islands"
     ],
-    "perfectSpangrams": [],
+    "perfectSpangrams": [
+      "island"
+    ],
     "hints": {
-      "sets": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "an": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "A word like 'a', used before a vowel sound.",
+            "example": "She ate _____ apple."
+          }
+        ]
+      },
+      "and": {
+        "senses": [
+          {
+            "partOfSpeech": "conjunction",
+            "definition": "A word that joins two things together.",
+            "example": "Peanut butter _____ jelly."
+          }
+        ]
+      },
+      "sans": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -23,78 +57,17 @@
         ],
         "generic": true
       },
-      "meet": {
+      "nasa": {
         "senses": [
           {
-            "partOfSpeech": "verb",
-            "definition": "come together",
-            "example": "I'll probably see you at the _____"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "satisfy or fulfill",
-            "example": "_____ a need"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "satisfy a condition or restriction",
-            "example": "Does this paper _____ the requirements for the degree?"
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
           }
-        ]
+        ],
+        "generic": true
       },
-      "seem": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "appear to exist",
-            "example": "There _____ no reason to go ahead with the project now"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "appearing to be true or probable",
-            "example": "It _____ that they are very gifted."
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "appear to one's own mind or opinion",
-            "example": "I _____ to be misunderstood by everyone"
-          }
-        ]
-      },
-      "teen": {
-        "senses": [
-          {
-            "partOfSpeech": "adjective",
-            "definition": "being of the age 13 through 19",
-            "example": "teenage mothers"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a juvenile between the onset of puberty and maturity",
-            "example": "The _____ was easy to notice."
-          }
-        ]
-      },
-      "stem": {
-        "senses": [
-          {
-            "partOfSpeech": "verb",
-            "definition": "remove the stem from",
-            "example": "for automatic natural language processing, the words must be stemmed"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "cause to point inward",
-            "example": "_____ your skis"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "grow out of, have roots in, originate in",
-            "example": "The increase in the national debt _____ from the last war"
-          }
-        ]
-      },
-      "seems": {
+      "lands": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -104,45 +77,17 @@
         ],
         "generic": true
       },
-      "sense": {
+      "nissan": {
         "senses": [
           {
-            "partOfSpeech": "noun",
-            "definition": "sound practical judgment",
-            "example": "Common _____ is not so common"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a general conscious awareness",
-            "example": "a _____ of security"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a natural appreciation or ability",
-            "example": "a keen musical _____"
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
           }
-        ]
+        ],
+        "generic": true
       },
-      "mess": {
-        "senses": [
-          {
-            "partOfSpeech": "noun",
-            "definition": "soft semiliquid food",
-            "example": "a _____ of porridge"
-          },
-          {
-            "partOfSpeech": "noun",
-            "definition": "a state of confusion and disorderliness",
-            "example": "the house was a _____"
-          },
-          {
-            "partOfSpeech": "verb",
-            "definition": "create a state of disorder in",
-            "example": "I _____ up my room while trying to find my passport."
-          }
-        ]
-      },
-      "mens": {
+      "dans": {
         "senses": [
           {
             "partOfSpeech": "",
@@ -152,63 +97,78 @@
         ],
         "generic": true
       },
-      "tenet": {
+      "alias": {
         "senses": [
           {
+            "partOfSpeech": "adverb",
+            "definition": "as known or named at another time or place",
+            "example": "Mr. Smith, _____ Mr. Lafayette"
+          },
+          {
             "partOfSpeech": "noun",
-            "definition": "a religious doctrine that is proclaimed as true without proof",
+            "definition": "a name that has been assumed temporarily",
             "example": "The _____ was easy to notice."
           }
         ]
+      },
+      "adds": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
       }
     },
     "answers": [
-      "egg",
-      "eggs",
-      "eng",
-      "ent",
-      "est",
-      "gee",
-      "gem",
-      "gen",
-      "gene",
-      "genes",
-      "get",
-      "gets",
-      "me",
-      "meet",
-      "meets",
-      "mem",
-      "men",
-      "mens",
-      "ment",
-      "mess",
-      "met",
-      "nest",
-      "net",
-      "see",
-      "seem",
-      "seems",
-      "seen",
-      "sees",
-      "segment",
-      "segments",
-      "sen",
-      "sense",
-      "sent",
-      "set",
-      "sets",
-      "ste",
-      "stem",
-      "tee",
-      "teem",
-      "teen",
-      "teens",
-      "ten",
-      "tenet",
-      "tent",
-      "test",
-      "tests"
+      "a",
+      "ad",
+      "add",
+      "adds",
+      "adidas",
+      "ads",
+      "aid",
+      "aids",
+      "ail",
+      "alias",
+      "all",
+      "an",
+      "and",
+      "as",
+      "asian",
+      "asin",
+      "asn",
+      "assail",
+      "dad",
+      "dans",
+      "das",
+      "dial",
+      "disdain",
+      "dna",
+      "indian",
+      "indians",
+      "island",
+      "islands",
+      "lad",
+      "laid",
+      "lan",
+      "land",
+      "lands",
+      "las",
+      "nail",
+      "nails",
+      "nasa",
+      "nissan",
+      "sad",
+      "said",
+      "sail",
+      "salad",
+      "san",
+      "sand",
+      "sans",
+      "sas"
     ]
   }
 }

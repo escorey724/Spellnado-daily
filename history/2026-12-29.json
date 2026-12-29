@@ -1,0 +1,174 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-29",
+  "puzzleIndex": 29,
+  "puzzle": {
+    "letters": "adilns",
+    "required": "a",
+    "wordCount": 46,
+    "spangrams": [
+      "island",
+      "islands"
+    ],
+    "perfectSpangrams": [
+      "island"
+    ],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "an": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "A word like 'a', used before a vowel sound.",
+            "example": "She ate _____ apple."
+          }
+        ]
+      },
+      "and": {
+        "senses": [
+          {
+            "partOfSpeech": "conjunction",
+            "definition": "A word that joins two things together.",
+            "example": "Peanut butter _____ jelly."
+          }
+        ]
+      },
+      "sans": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "nasa": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "lands": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "nissan": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "dans": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "alias": {
+        "senses": [
+          {
+            "partOfSpeech": "adverb",
+            "definition": "as known or named at another time or place",
+            "example": "Mr. Smith, _____ Mr. Lafayette"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a name that has been assumed temporarily",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "adds": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      }
+    },
+    "answers": [
+      "a",
+      "ad",
+      "add",
+      "adds",
+      "adidas",
+      "ads",
+      "aid",
+      "aids",
+      "ail",
+      "alias",
+      "all",
+      "an",
+      "and",
+      "as",
+      "asian",
+      "asin",
+      "asn",
+      "assail",
+      "dad",
+      "dans",
+      "das",
+      "dial",
+      "disdain",
+      "dna",
+      "indian",
+      "indians",
+      "island",
+      "islands",
+      "lad",
+      "laid",
+      "lan",
+      "land",
+      "lands",
+      "las",
+      "nail",
+      "nails",
+      "nasa",
+      "nissan",
+      "sad",
+      "said",
+      "sail",
+      "salad",
+      "san",
+      "sand",
+      "sans",
+      "sas"
+    ]
+  }
+}
