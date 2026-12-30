@@ -1,0 +1,208 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-30",
+  "puzzleIndex": 30,
+  "puzzle": {
+    "letters": "acdfinot",
+    "required": "a",
+    "wordCount": 66,
+    "spangrams": [
+      "confidant"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "an": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "A word like 'a', used before a vowel sound.",
+            "example": "She ate _____ apple."
+          }
+        ]
+      },
+      "and": {
+        "senses": [
+          {
+            "partOfSpeech": "conjunction",
+            "definition": "A word that joins two things together.",
+            "example": "Peanut butter _____ jelly."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "canon": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a rule or especially body of rules or principles generally established as valid and fundamental in a field or art or philosophy",
+            "example": "the neoclassical _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a priest who is a member of a cathedral chapter",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a ravine formed by a river in an area with little rainfall",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "nano": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      },
+      "indian": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 6-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ______"
+          }
+        ],
+        "generic": true
+      },
+      "contact": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "close interaction",
+            "example": "They kept in daily _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a communicative interaction",
+            "example": "The pilot made _____ with the base."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the act of touching physically",
+            "example": "Their fingers came in _____ with the light switch."
+          }
+        ]
+      },
+      "fanatic": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a person motivated by irrational enthusiasm for a cause or organization",
+            "example": "They're a _____ about politics."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "marked by excessive enthusiasm for and intense devotion to a cause or idea",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "cdna": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 4-letter word you can spell with today's letters.",
+            "example": "Can you find this word? ____"
+          }
+        ],
+        "generic": true
+      }
+    },
+    "answers": [
+      "a",
+      "acc",
+      "acid",
+      "act",
+      "action",
+      "ad",
+      "add",
+      "addiction",
+      "addition",
+      "ado",
+      "aft",
+      "aid",
+      "an",
+      "and",
+      "annotation",
+      "ant",
+      "anti",
+      "at",
+      "ata",
+      "ati",
+      "cad",
+      "can",
+      "canadian",
+      "cannon",
+      "canon",
+      "cant",
+      "cat",
+      "cdna",
+      "ciao",
+      "cincinnati",
+      "citation",
+      "coat",
+      "confidant",
+      "contact",
+      "contain",
+      "dad",
+      "dat",
+      "data",
+      "didactic",
+      "dna",
+      "donation",
+      "donna",
+      "fact",
+      "faction",
+      "fad",
+      "fan",
+      "fanatic",
+      "fat",
+      "fda",
+      "indian",
+      "indication",
+      "infant",
+      "iota",
+      "nano",
+      "nation",
+      "nato",
+      "notification",
+      "oaf",
+      "oat",
+      "tacit",
+      "tad",
+      "taint",
+      "tan",
+      "tat",
+      "tattoo",
+      "titanic"
+    ]
+  }
+}
