@@ -1,0 +1,260 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2026-12-31",
+  "puzzleIndex": 31,
+  "puzzle": {
+    "letters": "ocdeginr",
+    "required": "o",
+    "wordCount": 95,
+    "spangrams": [
+      "recording"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "iron": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "A strong metal used to make nails, pans, and bridges.",
+            "example": "The garden gate is made of _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "A hot tool that presses wrinkles out of clothes.",
+            "example": "Dad used the _____ on his shirt."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "To press clothes until they are smooth.",
+            "example": "Please _____ this shirt before school."
+          }
+        ]
+      },
+      "onion": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "A round vegetable with layers that can make your eyes water.",
+            "example": "She chopped an _____ for the soup."
+          }
+        ]
+      },
+      "doing": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "concord": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to arrange the words of a text so as to create a concordance",
+            "example": "The team _____ several thousand nouns, verbs, and adjectives."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "agreement of opinions",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the determination of grammatical inflection on the basis of word relations",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "indoor": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "within doors",
+            "example": "an _____ setting"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "located, suited for, or taking place within a building",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "coin": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to make up",
+            "example": "_____ phrases or words"
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to form by stamping, punching, or printing",
+            "example": "strike _____"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a flat metal piece (usually a disc) used as money",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "origin": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "properties attributable to your ancestry",
+            "example": "The family has a diverse _____."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the source of something's existence or from which it derives or is derived",
+            "example": "the rumor had its _____ in idle gossip"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "an event that is a beginning",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "gone": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "dead",
+            "example": "It was a _____ day."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "well in the past",
+            "example": "It was a _____ day."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "no longer retained",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "neon": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a colorless odorless gaseous element that give a red glow in a vacuum tube",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "decor": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "decoration consisting of the layout and furnishings of a livable interior",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "ceo",
+      "cio",
+      "cod",
+      "code",
+      "coding",
+      "coerce",
+      "cog",
+      "coin",
+      "coincide",
+      "con",
+      "concede",
+      "concern",
+      "concerned",
+      "concerning",
+      "concord",
+      "condo",
+      "condone",
+      "congo",
+      "coo",
+      "cord",
+      "core",
+      "corn",
+      "corner",
+      "corrode",
+      "decor",
+      "do",
+      "doc",
+      "dod",
+      "dodge",
+      "doe",
+      "dog",
+      "doing",
+      "don",
+      "done",
+      "donor",
+      "door",
+      "drone",
+      "eco",
+      "ego",
+      "encoding",
+      "eon",
+      "error",
+      "go",
+      "god",
+      "going",
+      "gone",
+      "goo",
+      "good",
+      "gore",
+      "icon",
+      "ignore",
+      "ignored",
+      "indoor",
+      "ion",
+      "iron",
+      "ironic",
+      "neo",
+      "neon",
+      "no",
+      "nod",
+      "node",
+      "nog",
+      "non",
+      "none",
+      "noon",
+      "nor",
+      "odd",
+      "ode",
+      "oecd",
+      "on",
+      "once",
+      "one",
+      "ongoing",
+      "onion",
+      "ooo",
+      "or",
+      "orc",
+      "order",
+      "ordered",
+      "ordering",
+      "ore",
+      "org",
+      "origin",
+      "record",
+      "recorded",
+      "recorder",
+      "recording",
+      "region",
+      "reno",
+      "rico",
+      "rigor",
+      "rio",
+      "rococo",
+      "rod",
+      "roe"
+    ]
+  }
+}
