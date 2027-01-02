@@ -1,0 +1,215 @@
+{
+  "timezone": "America/Chicago",
+  "epoch": "2026-09-01",
+  "date": "2027-01-02",
+  "puzzleIndex": 33,
+  "puzzle": {
+    "letters": "aclortu",
+    "required": "a",
+    "wordCount": 49,
+    "spangrams": [
+      "calculator"
+    ],
+    "perfectSpangrams": [],
+    "hints": {
+      "a": {
+        "senses": [
+          {
+            "partOfSpeech": "article",
+            "definition": "One single thing, not a specific one.",
+            "example": "I saw _____ bird on the fence."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "The first letter of the alphabet.",
+            "example": "The word apple starts with _____."
+          }
+        ]
+      },
+      "at": {
+        "senses": [
+          {
+            "partOfSpeech": "preposition",
+            "definition": "In a place or a time.",
+            "example": "Meet me _____ the park."
+          }
+        ]
+      },
+      "carlo": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "alto": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "the lowest female singing voice",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "the highest adult male singing voice",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a singer whose voice lies in the alto clef",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "taut": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "pulled or drawn tight",
+            "example": "_____ sails"
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "subjected to great tension",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "cart": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to transport something in a cart",
+            "example": "I _____ the groceries around."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "wheeled vehicle that can be pushed by a person",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a heavy open wagon usually having two wheels and drawn by an animal",
+            "example": "The _____ was easy to notice."
+          }
+        ]
+      },
+      "call": {
+        "senses": [
+          {
+            "partOfSpeech": "noun",
+            "definition": "a request",
+            "example": "many _____ for Christmas stories"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a brief social visit",
+            "example": "senior professors' wives no longer make afternoon _____ on newcomers"
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a telephone connection",
+            "example": "They reported several anonymous _____."
+          }
+        ]
+      },
+      "tall": {
+        "senses": [
+          {
+            "partOfSpeech": "adjective",
+            "definition": "lofty in style",
+            "example": "They engaged in so much _____ talk."
+          },
+          {
+            "partOfSpeech": "noun",
+            "definition": "a garment size for a tall person",
+            "example": "The _____ was easy to notice."
+          },
+          {
+            "partOfSpeech": "adjective",
+            "definition": "impressively difficult",
+            "example": "It was a _____ day."
+          }
+        ]
+      },
+      "ultra": {
+        "senses": [
+          {
+            "partOfSpeech": "",
+            "definition": "A 5-letter word you can spell with today's letters.",
+            "example": "Can you find this word? _____"
+          }
+        ],
+        "generic": true
+      },
+      "attract": {
+        "senses": [
+          {
+            "partOfSpeech": "verb",
+            "definition": "to exert a force on a body causing it to approach or prevent it from moving away",
+            "example": "The gravitational pull of a planet _____ other bodies."
+          },
+          {
+            "partOfSpeech": "verb",
+            "definition": "to direct toward itself or oneself by means of some psychological power or physical attributes",
+            "example": "Their good looks _____ the stares of many potential suitors."
+          }
+        ]
+      }
+    },
+    "answers": [
+      "a",
+      "acc",
+      "act",
+      "actor",
+      "actual",
+      "all",
+      "alot",
+      "alt",
+      "alto",
+      "arc",
+      "art",
+      "at",
+      "ata",
+      "attract",
+      "aurora",
+      "auto",
+      "calculator",
+      "call",
+      "car",
+      "carlo",
+      "carol",
+      "cart",
+      "cat",
+      "coal",
+      "coat",
+      "collar",
+      "coral",
+      "cultural",
+      "lac",
+      "lat",
+      "local",
+      "locator",
+      "oar",
+      "oat",
+      "oracular",
+      "oral",
+      "orator",
+      "rat",
+      "rca",
+      "rural",
+      "tall",
+      "tar",
+      "tat",
+      "tattoo",
+      "taut",
+      "total",
+      "tract",
+      "tractor",
+      "ultra"
+    ]
+  }
+}
